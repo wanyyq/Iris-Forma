@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb" format="2">
+  <unicode hex="0306"/>
+  <anchor x="208" y="510" name="_top"/>
+  <anchor x="208" y="736" name="top"/>
+  <outline>
+    <contour>
+      <point x="208" y="602" type="curve" smooth="yes"/>
+      <point x="287" y="602"/>
+      <point x="344" y="658"/>
+      <point x="344" y="736" type="curve"/>
+      <point x="251" y="736" type="line"/>
+      <point x="251" y="707"/>
+      <point x="234" y="689"/>
+      <point x="208" y="689" type="curve" smooth="yes"/>
+      <point x="182" y="689"/>
+      <point x="165" y="707"/>
+      <point x="165" y="736" type="curve"/>
+      <point x="72" y="736" type="line"/>
+      <point x="72" y="658"/>
+      <point x="129" y="602"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>416</integer>
+    </dict>
+  </lib>
+</glyph>

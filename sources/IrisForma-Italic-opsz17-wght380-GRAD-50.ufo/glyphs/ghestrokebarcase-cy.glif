@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ghestrokebarcase-cy" format="2">
+  <advance width="427"/>
+  <outline>
+    <contour>
+      <point x="296" y="237" type="line"/>
+      <point x="306" y="294" type="line"/>
+      <point x="16" y="294" type="line"/>
+      <point x="6" y="237" type="line"/>
+    </contour>
+  </outline>
+</glyph>

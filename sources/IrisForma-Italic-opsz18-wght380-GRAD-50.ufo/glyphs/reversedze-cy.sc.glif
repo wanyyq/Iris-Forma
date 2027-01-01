@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="reversedze-cy.sc" format="2">
+  <advance width="489"/>
+  <anchor x="198" y="0" name="bottom"/>
+  <anchor x="300" y="580" name="top"/>
+  <outline>
+    <contour>
+      <point x="221" y="-16" type="curve" smooth="yes"/>
+      <point x="314" y="-16"/>
+      <point x="380" y="27"/>
+      <point x="425" y="92" type="curve"/>
+      <point x="382" y="132" type="line"/>
+      <point x="352" y="86"/>
+      <point x="300" y="45"/>
+      <point x="225" y="45" type="curve" smooth="yes"/>
+      <point x="152" y="45"/>
+      <point x="89" y="72"/>
+      <point x="89" y="155" type="curve" smooth="yes"/>
+      <point x="89" y="235"/>
+      <point x="150" y="277"/>
+      <point x="220" y="277" type="curve" smooth="yes"/>
+      <point x="316" y="277" type="line"/>
+      <point x="325" y="332" type="line"/>
+      <point x="248" y="332" type="line" smooth="yes"/>
+      <point x="178" y="332"/>
+      <point x="151" y="375"/>
+      <point x="151" y="429" type="curve" smooth="yes"/>
+      <point x="151" y="490"/>
+      <point x="209" y="535"/>
+      <point x="279" y="535" type="curve" smooth="yes"/>
+      <point x="346" y="535"/>
+      <point x="394" y="497"/>
+      <point x="420" y="443" type="curve"/>
+      <point x="476" y="475" type="line"/>
+      <point x="439" y="555"/>
+      <point x="373" y="596"/>
+      <point x="282" y="596" type="curve" smooth="yes"/>
+      <point x="171" y="596"/>
+      <point x="87" y="526"/>
+      <point x="87" y="428" type="curve" smooth="yes"/>
+      <point x="87" y="379"/>
+      <point x="109" y="343"/>
+      <point x="154" y="316" type="curve"/>
+      <point x="154" y="312" type="line"/>
+      <point x="73" y="290"/>
+      <point x="24" y="231"/>
+      <point x="24" y="153" type="curve" smooth="yes"/>
+      <point x="24" y="46"/>
+      <point x="111" y="-16"/>
+    </contour>
+  </outline>
+</glyph>

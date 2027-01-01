@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lje-cy.sc" format="2">
+  <advance width="851"/>
+  <outline>
+    <contour>
+      <point x="18" y="-6" type="curve" smooth="yes"/>
+      <point x="147" y="-6"/>
+      <point x="213" y="87"/>
+      <point x="244" y="265" type="curve" smooth="yes"/>
+      <point x="278" y="458" type="line"/>
+      <point x="440" y="458" type="line"/>
+      <point x="359" y="0" type="line"/>
+      <point x="549" y="0" type="line" smooth="yes"/>
+      <point x="705" y="0"/>
+      <point x="809" y="86"/>
+      <point x="809" y="216" type="curve" smooth="yes"/>
+      <point x="809" y="317"/>
+      <point x="722" y="384"/>
+      <point x="592" y="384" type="curve" smooth="yes"/>
+      <point x="498" y="384" type="line"/>
+      <point x="477" y="269" type="line"/>
+      <point x="586" y="269" type="line" smooth="yes"/>
+      <point x="640" y="269"/>
+      <point x="678" y="244"/>
+      <point x="678" y="204" type="curve" smooth="yes"/>
+      <point x="678" y="154"/>
+      <point x="636" y="119"/>
+      <point x="572" y="119" type="curve" smooth="yes"/>
+      <point x="511" y="119" type="line"/>
+      <point x="592" y="580" type="line"/>
+      <point x="175" y="580" type="line"/>
+      <point x="129" y="322" type="line" smooth="yes"/>
+      <point x="94" y="127"/>
+      <point x="63" y="115"/>
+      <point x="25" y="115" type="curve" smooth="yes"/>
+      <point x="15" y="115"/>
+      <point x="4" y="116"/>
+      <point x="-3" y="119" type="curve"/>
+      <point x="-24" y="-2" type="line"/>
+      <point x="-16" y="-4"/>
+      <point x="7" y="-6"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>el-cy.sc</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>softsign-cy.sc</string>
+    </dict>
+  </lib>
+</glyph>

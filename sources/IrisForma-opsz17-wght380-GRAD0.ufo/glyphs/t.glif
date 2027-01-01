@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="t" format="2">
+  <advance width="358"/>
+  <unicode hex="0074"/>
+  <anchor x="220" y="0" name="bottom"/>
+  <anchor x="172" y="255" name="center"/>
+  <anchor x="196" y="670" name="top"/>
+  <anchor x="256" y="526" name="topright"/>
+  <outline>
+    <component base="t-bar_one"/>
+    <component base="tlig" xOffset="1"/>
+    <component base="t-bar_two"/>
+  </outline>
+</glyph>

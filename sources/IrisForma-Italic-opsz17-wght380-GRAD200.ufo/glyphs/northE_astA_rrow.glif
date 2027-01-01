@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="northEastArrow" format="2">
+  <advance width="762"/>
+  <unicode hex="2197"/>
+  <outline>
+    <contour>
+      <point x="57" y="-20" type="line"/>
+      <point x="614" y="538" type="line"/>
+      <point x="724" y="425" type="line"/>
+      <point x="724" y="713" type="line"/>
+      <point x="440" y="713" type="line"/>
+      <point x="548" y="603" type="line"/>
+      <point x="-7" y="46" type="line"/>
+    </contour>
+  </outline>
+</glyph>

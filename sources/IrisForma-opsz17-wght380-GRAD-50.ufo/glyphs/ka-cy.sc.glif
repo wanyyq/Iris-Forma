@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ka-cy.sc" format="2">
+  <advance width="531"/>
+  <anchor x="274" y="0" name="bottom"/>
+  <anchor x="523" y="0" name="bottomright"/>
+  <anchor x="270" y="290" name="center"/>
+  <anchor x="270" y="580" name="top"/>
+  <outline>
+    <contour>
+      <point x="82" y="0" type="line"/>
+      <point x="147" y="0" type="line"/>
+      <point x="147" y="258" type="line"/>
+      <point x="186" y="258" type="line"/>
+      <point x="431" y="0" type="line"/>
+      <point x="512" y="0" type="line"/>
+      <point x="512" y="4" type="line"/>
+      <point x="244" y="287" type="line"/>
+      <point x="499" y="576" type="line"/>
+      <point x="499" y="580" type="line"/>
+      <point x="426" y="580" type="line"/>
+      <point x="189" y="307" type="line"/>
+      <point x="147" y="307" type="line"/>
+      <point x="147" y="580" type="line"/>
+      <point x="82" y="580" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>en-cy.sc</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Delta" format="2">
+  <advance width="721"/>
+  <unicode hex="0394"/>
+  <outline>
+    <contour>
+      <point x="-2" y="0" type="line"/>
+      <point x="633" y="0" type="line"/>
+      <point x="646" y="74" type="line"/>
+      <point x="518" y="716" type="line"/>
+      <point x="361" y="716" type="line"/>
+      <point x="11" y="75" type="line"/>
+    </contour>
+    <contour>
+      <point x="188" y="124" type="line"/>
+      <point x="412" y="561" type="line"/>
+      <point x="420" y="561" type="line"/>
+      <point x="495" y="124" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=A+20</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=A+20</string>
+    </dict>
+  </lib>
+</glyph>

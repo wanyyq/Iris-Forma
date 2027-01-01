@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="K" format="2">
+  <advance width="685"/>
+  <unicode hex="004B"/>
+  <anchor x="346" y="0" name="bottom"/>
+  <anchor x="340" y="716" name="top"/>
+  <outline>
+    <contour>
+      <point x="81" y="0" type="line"/>
+      <point x="216" y="0" type="line"/>
+      <point x="216" y="293" type="line"/>
+      <point x="216" y="716" type="line"/>
+      <point x="81" y="716" type="line"/>
+    </contour>
+    <contour>
+      <point x="511" y="0" type="line"/>
+      <point x="676" y="0" type="line"/>
+      <point x="676" y="8" type="line"/>
+      <point x="356" y="460" type="line"/>
+      <point x="263" y="353" type="line"/>
+    </contour>
+    <contour>
+      <point x="151" y="132" type="line"/>
+      <point x="649" y="708" type="line"/>
+      <point x="649" y="716" type="line"/>
+      <point x="486" y="716" type="line"/>
+      <point x="153" y="320" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>H</string>
+    </dict>
+  </lib>
+</glyph>

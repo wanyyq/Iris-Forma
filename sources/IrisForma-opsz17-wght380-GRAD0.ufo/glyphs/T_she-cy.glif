@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tshe-cy" format="2">
+  <advance width="731"/>
+  <unicode hex="040B"/>
+  <outline>
+    <contour>
+      <point x="201" y="0" type="line"/>
+      <point x="286" y="0" type="line"/>
+      <point x="286" y="309" type="line"/>
+      <point x="321" y="341"/>
+      <point x="378" y="360"/>
+      <point x="443" y="360" type="curve" smooth="yes"/>
+      <point x="527" y="360"/>
+      <point x="584" y="308"/>
+      <point x="584" y="211" type="curve" smooth="yes"/>
+      <point x="584" y="0" type="line"/>
+      <point x="669" y="0" type="line"/>
+      <point x="669" y="226" type="line" smooth="yes"/>
+      <point x="669" y="362"/>
+      <point x="574" y="440"/>
+      <point x="459" y="440" type="curve" smooth="yes"/>
+      <point x="379" y="440"/>
+      <point x="328" y="425"/>
+      <point x="286" y="399" type="curve"/>
+      <point x="286" y="398" type="line"/>
+      <point x="286" y="453" type="line"/>
+      <point x="286" y="675" type="line"/>
+      <point x="201" y="675" type="line"/>
+    </contour>
+    <contour>
+      <point x="24" y="635" type="line"/>
+      <point x="506" y="635" type="line"/>
+      <point x="506" y="716" type="line"/>
+      <point x="24" y="716" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>T</string>
+    </dict>
+  </lib>
+</glyph>

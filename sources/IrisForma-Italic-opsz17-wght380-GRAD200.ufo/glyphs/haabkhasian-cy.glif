@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="haabkhasian-cy" format="2">
+  <advance width="622"/>
+  <unicode hex="04A9"/>
+  <outline>
+    <contour>
+      <point x="31" y="233" type="curve" smooth="yes"/>
+      <point x="31" y="85"/>
+      <point x="122" y="-15"/>
+      <point x="270" y="-15" type="curve" smooth="yes"/>
+      <point x="434" y="-15"/>
+      <point x="583" y="136"/>
+      <point x="583" y="321" type="curve" smooth="yes"/>
+      <point x="583" y="441"/>
+      <point x="540" y="512"/>
+      <point x="432" y="512" type="curve" smooth="yes"/>
+      <point x="311" y="512"/>
+      <point x="240" y="370"/>
+      <point x="240" y="232" type="curve" smooth="yes"/>
+      <point x="240" y="31"/>
+      <point x="374" y="-33"/>
+      <point x="551" y="5" type="curve"/>
+      <point x="574" y="111" type="line"/>
+      <point x="436" y="58"/>
+      <point x="339" y="58"/>
+      <point x="339" y="220" type="curve" smooth="yes"/>
+      <point x="339" y="330"/>
+      <point x="367" y="413"/>
+      <point x="425" y="413" type="curve" smooth="yes"/>
+      <point x="456" y="413"/>
+      <point x="468" y="376"/>
+      <point x="468" y="318" type="curve" smooth="yes"/>
+      <point x="468" y="184"/>
+      <point x="413" y="84"/>
+      <point x="268" y="84" type="curve" smooth="yes"/>
+      <point x="189" y="84"/>
+      <point x="146" y="169"/>
+      <point x="146" y="251" type="curve" smooth="yes"/>
+      <point x="146" y="347"/>
+      <point x="180" y="406"/>
+      <point x="248" y="435" type="curve"/>
+      <point x="238" y="539" type="line"/>
+      <point x="125" y="520"/>
+      <point x="31" y="402"/>
+    </contour>
+  </outline>
+</glyph>

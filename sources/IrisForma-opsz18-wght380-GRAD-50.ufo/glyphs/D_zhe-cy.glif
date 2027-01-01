@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dzhe-cy" format="2">
+  <advance width="663"/>
+  <unicode hex="040F"/>
+  <outline>
+    <contour>
+      <point x="299" y="-152" type="line"/>
+      <point x="364" y="-152" type="line"/>
+      <point x="364" y="0" type="line"/>
+      <point x="574" y="0" type="line"/>
+      <point x="574" y="716" type="line"/>
+      <point x="509" y="716" type="line"/>
+      <point x="509" y="61" type="line"/>
+      <point x="154" y="61" type="line"/>
+      <point x="154" y="716" type="line"/>
+      <point x="89" y="716" type="line"/>
+      <point x="89" y="0" type="line"/>
+      <point x="299" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>En-cy</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=|</string>
+    </dict>
+  </lib>
+</glyph>

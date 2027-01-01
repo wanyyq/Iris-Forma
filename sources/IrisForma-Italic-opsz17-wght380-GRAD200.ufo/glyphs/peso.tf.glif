@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="peso.tf" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="21" y="362" type="line"/>
+      <point x="615" y="362" type="line"/>
+      <point x="627" y="436" type="line"/>
+      <point x="33" y="436" type="line"/>
+    </contour>
+    <contour>
+      <point x="254" y="621" type="line"/>
+      <point x="329" y="621" type="line" smooth="yes"/>
+      <point x="418" y="621"/>
+      <point x="464" y="587"/>
+      <point x="464" y="494" type="curve" smooth="yes"/>
+      <point x="464" y="378"/>
+      <point x="421" y="312"/>
+      <point x="289" y="312" type="curve" smooth="yes"/>
+      <point x="140" y="312" type="line"/>
+      <point x="125" y="211" type="line"/>
+      <point x="271" y="211" type="line" smooth="yes"/>
+      <point x="465" y="211"/>
+      <point x="576" y="341"/>
+      <point x="576" y="504" type="curve" smooth="yes"/>
+      <point x="576" y="627"/>
+      <point x="487" y="717"/>
+      <point x="345" y="717" type="curve" smooth="yes"/>
+      <point x="158" y="717" type="line"/>
+      <point x="32" y="0" type="line"/>
+      <point x="147" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="46" y="502" type="line"/>
+      <point x="640" y="502" type="line"/>
+      <point x="651" y="576" type="line"/>
+      <point x="57" y="576" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
+      <string>=600</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ge-cy.sc" format="2">
+  <advance width="451"/>
+  <anchor x="69" y="0" name="bottom"/>
+  <anchor x="144" y="255" name="center"/>
+  <anchor x="305" y="580" name="top"/>
+  <outline>
+    <contour>
+      <point x="37" y="0" type="line"/>
+      <point x="102" y="0" type="line"/>
+      <point x="194" y="519" type="line"/>
+      <point x="473" y="519" type="line"/>
+      <point x="483" y="580" type="line"/>
+      <point x="139" y="580" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>en-cy.sc</string>
+    </dict>
+  </lib>
+</glyph>

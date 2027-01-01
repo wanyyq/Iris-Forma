@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="descender1sc-cy" format="2">
+  <advance width="452"/>
+  <outline>
+    <contour>
+      <point x="312" y="0" type="line"/>
+      <point x="342" y="0" type="line"/>
+      <point x="320" y="-123" type="line"/>
+      <point x="382" y="-123" type="line"/>
+      <point x="415" y="62" type="line"/>
+      <point x="323" y="62" type="line"/>
+    </contour>
+  </outline>
+</glyph>

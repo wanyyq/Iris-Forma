@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ghestroke-cy.loclBSH" format="2">
+  <advance width="407"/>
+  <outline>
+    <contour>
+      <point x="62" y="0" type="line"/>
+      <point x="147" y="0" type="line"/>
+      <point x="147" y="433" type="line"/>
+      <point x="382" y="433" type="line"/>
+      <point x="382" y="510" type="line"/>
+      <point x="62" y="510" type="line"/>
+    </contour>
+    <contour>
+      <point x="117" y="223" type="line"/>
+      <point x="347" y="223" type="line"/>
+      <point x="347" y="290" type="line"/>
+      <point x="117" y="290" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>en-cy</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>ge-cy</string>
+    </dict>
+  </lib>
+</glyph>

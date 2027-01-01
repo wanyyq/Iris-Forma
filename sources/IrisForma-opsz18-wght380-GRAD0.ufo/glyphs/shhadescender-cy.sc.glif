@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="shhadescender-cy.sc" format="2">
+  <advance width="605"/>
+  <outline>
+    <contour>
+      <point x="495" y="-123" type="line"/>
+      <point x="577" y="-123" type="line"/>
+      <point x="577" y="78" type="line"/>
+      <point x="503" y="78" type="line"/>
+      <point x="503" y="192" type="line" smooth="yes"/>
+      <point x="503" y="303"/>
+      <point x="415" y="369"/>
+      <point x="304" y="369" type="curve" smooth="yes"/>
+      <point x="236" y="369"/>
+      <point x="191" y="359"/>
+      <point x="155" y="341" type="curve"/>
+      <point x="155" y="580" type="line"/>
+      <point x="72" y="580" type="line"/>
+      <point x="72" y="0" type="line"/>
+      <point x="155" y="0" type="line"/>
+      <point x="155" y="257" type="line"/>
+      <point x="184" y="278"/>
+      <point x="227" y="292"/>
+      <point x="288" y="292" type="curve" smooth="yes"/>
+      <point x="366" y="292"/>
+      <point x="419" y="252"/>
+      <point x="419" y="178" type="curve" smooth="yes"/>
+      <point x="419" y="0" type="line"/>
+      <point x="495" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>en-cy.sc</string>
+    </dict>
+  </lib>
+</glyph>

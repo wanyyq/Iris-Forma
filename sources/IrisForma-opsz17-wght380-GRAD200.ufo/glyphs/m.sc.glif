@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="m.sc" format="2">
+  <advance width="732"/>
+  <anchor x="366" y="0" name="bottom"/>
+  <anchor x="366" y="580" name="top"/>
+  <outline>
+    <contour>
+      <point x="62" y="0" type="line"/>
+      <point x="172" y="0" type="line"/>
+      <point x="172" y="321" type="line"/>
+      <point x="159" y="427" type="line"/>
+      <point x="159" y="427" type="line"/>
+      <point x="323" y="0" type="line"/>
+      <point x="408" y="0" type="line"/>
+      <point x="575" y="435" type="line"/>
+      <point x="575" y="435" type="line"/>
+      <point x="560" y="321" type="line"/>
+      <point x="560" y="0" type="line"/>
+      <point x="670" y="0" type="line"/>
+      <point x="670" y="580" type="line"/>
+      <point x="524" y="580" type="line"/>
+      <point x="366" y="168" type="line"/>
+      <point x="366" y="168" type="line"/>
+      <point x="209" y="580" type="line"/>
+      <point x="62" y="580" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>h.sc</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=|</string>
+    </dict>
+  </lib>
+</glyph>

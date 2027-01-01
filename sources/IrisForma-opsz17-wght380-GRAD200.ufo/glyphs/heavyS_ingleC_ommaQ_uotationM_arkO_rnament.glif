@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="heavySingleCommaQuotationMarkOrnament" format="2">
+  <advance width="351"/>
+  <unicode hex="275C"/>
+  <outline>
+    <contour>
+      <point x="130" y="226" type="line"/>
+      <point x="262" y="413" type="line"/>
+      <point x="299" y="466"/>
+      <point x="327" y="512"/>
+      <point x="327" y="573" type="curve"/>
+      <point x="327" y="657"/>
+      <point x="260" y="732"/>
+      <point x="175" y="732" type="curve"/>
+      <point x="90" y="732"/>
+      <point x="24" y="668"/>
+      <point x="24" y="581" type="curve"/>
+      <point x="24" y="490"/>
+      <point x="107" y="447"/>
+      <point x="141" y="447" type="curve"/>
+      <point x="141" y="446" type="line"/>
+      <point x="32" y="291" type="line"/>
+    </contour>
+  </outline>
+</glyph>

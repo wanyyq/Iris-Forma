@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="northWestArrow.ss05" format="2">
+  <advance width="641"/>
+  <outline>
+    <contour>
+      <point x="558" y="102" type="line"/>
+      <point x="596" y="141" type="line"/>
+      <point x="181" y="557" type="line"/>
+      <point x="181" y="561" type="line"/>
+      <point x="428" y="561" type="line"/>
+      <point x="428" y="615" type="line"/>
+      <point x="86" y="620" type="line"/>
+      <point x="86" y="271" type="line"/>
+      <point x="140" y="271" type="line"/>
+      <point x="140" y="513" type="line"/>
+      <point x="146" y="513" type="line"/>
+    </contour>
+  </outline>
+</glyph>

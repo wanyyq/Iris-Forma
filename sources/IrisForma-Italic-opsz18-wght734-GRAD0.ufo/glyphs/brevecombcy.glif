@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecombcy" format="2">
+  <advance width="416"/>
+  <guideline x="271" y="617" angle="81.7644"/>
+  <anchor x="256" y="510" name="_top"/>
+  <outline>
+    <contour>
+      <point x="272" y="579" type="curve" smooth="yes"/>
+      <point x="369" y="579"/>
+      <point x="441" y="634"/>
+      <point x="453" y="715" type="curve"/>
+      <point x="356" y="715" type="line"/>
+      <point x="350" y="679"/>
+      <point x="319" y="655"/>
+      <point x="279" y="655" type="curve" smooth="yes"/>
+      <point x="237" y="655"/>
+      <point x="212" y="679"/>
+      <point x="218" y="715" type="curve"/>
+      <point x="121" y="715" type="line"/>
+      <point x="107" y="634"/>
+      <point x="171" y="579"/>
+    </contour>
+  </outline>
+</glyph>

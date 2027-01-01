@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="el-cy.loclBGR.sc" format="2">
+  <advance width="515"/>
+  <outline>
+    <contour>
+      <point x="19" y="0" type="line"/>
+      <point x="87" y="0" type="line"/>
+      <point x="219" y="419" type="line"/>
+      <point x="256" y="521" type="line"/>
+      <point x="260" y="521" type="line"/>
+      <point x="295" y="419" type="line"/>
+      <point x="428" y="0" type="line"/>
+      <point x="496" y="0" type="line"/>
+      <point x="298" y="580" type="line"/>
+      <point x="216" y="580" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>a.sc</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=|</string>
+    </dict>
+  </lib>
+</glyph>

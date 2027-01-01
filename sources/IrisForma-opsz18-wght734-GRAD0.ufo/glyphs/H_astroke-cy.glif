@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hastroke-cy" format="2">
+  <advance width="682"/>
+  <unicode hex="04FE"/>
+  <outline>
+    <contour>
+      <point x="13" y="0" type="line"/>
+      <point x="181" y="0" type="line"/>
+      <point x="337" y="258" type="line"/>
+      <point x="360" y="258" type="line"/>
+      <point x="651" y="716" type="line"/>
+      <point x="483" y="716" type="line"/>
+      <point x="345" y="482" type="line"/>
+      <point x="315" y="482" type="line"/>
+    </contour>
+    <contour>
+      <point x="31" y="716" type="line"/>
+      <point x="321" y="258" type="line"/>
+      <point x="345" y="258" type="line"/>
+      <point x="501" y="0" type="line"/>
+      <point x="669" y="0" type="line"/>
+      <point x="367" y="482" type="line"/>
+      <point x="337" y="482" type="line"/>
+      <point x="198" y="716" type="line"/>
+    </contour>
+    <contour>
+      <point x="102" y="326" type="line"/>
+      <point x="580" y="326" type="line"/>
+      <point x="580" y="422" type="line"/>
+      <point x="102" y="422" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>Ha-cy</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>Ha-cy</string>
+    </dict>
+  </lib>
+</glyph>

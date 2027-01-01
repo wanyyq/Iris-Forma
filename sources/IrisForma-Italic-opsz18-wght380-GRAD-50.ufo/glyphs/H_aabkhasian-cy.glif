@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Haabkhasian-cy" format="2">
+  <advance width="847"/>
+  <unicode hex="04A8"/>
+  <outline>
+    <contour>
+      <point x="823" y="442" type="curve" smooth="yes"/>
+      <point x="823" y="595"/>
+      <point x="750" y="698"/>
+      <point x="641" y="698" type="curve" smooth="yes"/>
+      <point x="492" y="698"/>
+      <point x="392" y="549"/>
+      <point x="392" y="327" type="curve" smooth="yes"/>
+      <point x="392" y="102"/>
+      <point x="535" y="-29"/>
+      <point x="748" y="1" type="curve"/>
+      <point x="757" y="64" type="line"/>
+      <point x="578" y="26"/>
+      <point x="458" y="129"/>
+      <point x="458" y="321" type="curve" smooth="yes"/>
+      <point x="458" y="509"/>
+      <point x="530" y="637"/>
+      <point x="637" y="637" type="curve" smooth="yes"/>
+      <point x="709" y="637"/>
+      <point x="757" y="560"/>
+      <point x="757" y="448" type="curve" smooth="yes"/>
+      <point x="757" y="209"/>
+      <point x="619" y="48"/>
+      <point x="414" y="48" type="curve" smooth="yes"/>
+      <point x="257" y="48"/>
+      <point x="151" y="162"/>
+      <point x="151" y="330" type="curve" smooth="yes"/>
+      <point x="151" y="515"/>
+      <point x="251" y="652"/>
+      <point x="400" y="670" type="curve"/>
+      <point x="405" y="734" type="line"/>
+      <point x="214" y="715"/>
+      <point x="85" y="555"/>
+      <point x="85" y="336" type="curve" smooth="yes"/>
+      <point x="85" y="127"/>
+      <point x="219" y="-13"/>
+      <point x="418" y="-13" type="curve" smooth="yes"/>
+      <point x="660" y="-13"/>
+      <point x="823" y="170"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+    </dict>
+  </lib>
+</glyph>

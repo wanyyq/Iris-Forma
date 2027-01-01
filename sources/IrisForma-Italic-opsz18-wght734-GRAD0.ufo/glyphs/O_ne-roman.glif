@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="One-roman" format="2">
+  <advance width="492"/>
+  <unicode hex="2160"/>
+  <outline>
+    <contour>
+      <point x="-21" y="0" type="line"/>
+      <point x="416" y="0" type="line"/>
+      <point x="438" y="119" type="line"/>
+      <point x="0" y="119" type="line"/>
+    </contour>
+    <contour>
+      <point x="143" y="61" type="line"/>
+      <point x="274" y="61" type="line"/>
+      <point x="388" y="675" type="line"/>
+      <point x="257" y="675" type="line"/>
+    </contour>
+    <contour>
+      <point x="89" y="597" type="line"/>
+      <point x="528" y="597" type="line"/>
+      <point x="549" y="716" type="line"/>
+      <point x="111" y="716" type="line"/>
+    </contour>
+  </outline>
+</glyph>

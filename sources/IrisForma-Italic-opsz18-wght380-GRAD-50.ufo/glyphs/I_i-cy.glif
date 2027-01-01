@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ii-cy" format="2">
+  <advance width="696"/>
+  <unicode hex="0418"/>
+  <anchor x="488" y="0" name="bottomright"/>
+  <anchor x="429" y="716" name="top"/>
+  <outline>
+    <contour>
+      <point x="43" y="0" type="line"/>
+      <point x="111" y="0" type="line"/>
+      <point x="603" y="599" type="line"/>
+      <point x="608" y="599" type="line"/>
+      <point x="577" y="442" type="line"/>
+      <point x="498" y="0" type="line"/>
+      <point x="563" y="0" type="line"/>
+      <point x="689" y="716" type="line"/>
+      <point x="624" y="716" type="line"/>
+      <point x="133" y="117" type="line"/>
+      <point x="123" y="117" type="line"/>
+      <point x="155" y="273" type="line"/>
+      <point x="234" y="716" type="line"/>
+      <point x="169" y="716" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>En-cy</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=|</string>
+    </dict>
+  </lib>
+</glyph>

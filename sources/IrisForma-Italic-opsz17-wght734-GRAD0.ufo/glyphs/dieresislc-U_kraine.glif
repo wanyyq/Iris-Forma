@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresislc-Ukraine" format="2">
+  <advance width="275"/>
+  <anchor x="184" y="526" name="_top"/>
+  <outline>
+    <contour>
+      <point x="305" y="633" type="curve" smooth="yes"/>
+      <point x="346" y="633"/>
+      <point x="377" y="665"/>
+      <point x="377" y="705" type="curve" smooth="yes"/>
+      <point x="377" y="745"/>
+      <point x="346" y="776"/>
+      <point x="305" y="776" type="curve" smooth="yes"/>
+      <point x="266" y="776"/>
+      <point x="234" y="745"/>
+      <point x="234" y="705" type="curve" smooth="yes"/>
+      <point x="234" y="665"/>
+      <point x="266" y="633"/>
+    </contour>
+    <contour>
+      <point x="127" y="633" type="curve"/>
+      <point x="167" y="633"/>
+      <point x="198" y="665"/>
+      <point x="198" y="705" type="curve" smooth="yes"/>
+      <point x="198" y="745"/>
+      <point x="167" y="776"/>
+      <point x="127" y="776" type="curve" smooth="yes"/>
+      <point x="87" y="776"/>
+      <point x="55" y="745"/>
+      <point x="55" y="705" type="curve" smooth="yes"/>
+      <point x="55" y="665"/>
+      <point x="87" y="633"/>
+    </contour>
+  </outline>
+</glyph>

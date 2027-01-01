@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="j.sc" format="2">
+  <advance width="475"/>
+  <anchor x="177" y="0" name="bottom"/>
+  <anchor x="422" y="580" name="top"/>
+  <outline>
+    <contour>
+      <point x="175" y="-16" type="curve" smooth="yes"/>
+      <point x="285" y="-16"/>
+      <point x="377" y="34"/>
+      <point x="402" y="175" type="curve" smooth="yes"/>
+      <point x="474" y="580" type="line"/>
+      <point x="369" y="580" type="line"/>
+      <point x="297" y="177" type="line" smooth="yes"/>
+      <point x="284" y="106"/>
+      <point x="246" y="83"/>
+      <point x="183" y="83" type="curve" smooth="yes"/>
+      <point x="127" y="83"/>
+      <point x="103" y="117"/>
+      <point x="103" y="179" type="curve"/>
+      <point x="8" y="156" type="line"/>
+      <point x="8" y="52"/>
+      <point x="70" y="-16"/>
+    </contour>
+  </outline>
+</glyph>

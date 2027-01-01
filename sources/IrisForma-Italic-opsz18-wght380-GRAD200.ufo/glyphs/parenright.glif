@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenright" format="2">
+  <advance width="322"/>
+  <unicode hex="0029"/>
+  <outline>
+    <contour>
+      <point x="25" y="-159" type="line"/>
+      <point x="183" y="-35"/>
+      <point x="304" y="185"/>
+      <point x="304" y="394" type="curve" smooth="yes"/>
+      <point x="304" y="564"/>
+      <point x="232" y="712"/>
+      <point x="174" y="794" type="curve"/>
+      <point x="87" y="733" type="line"/>
+      <point x="139" y="649"/>
+      <point x="178" y="527"/>
+      <point x="178" y="409" type="curve" smooth="yes"/>
+      <point x="178" y="197"/>
+      <point x="91" y="50"/>
+      <point x="-51" y="-82" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=|parenleft</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=|parenleft</string>
+    </dict>
+  </lib>
+</glyph>

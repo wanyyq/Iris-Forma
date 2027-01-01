@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kabashkir-cy.sc" format="2">
+  <advance width="660"/>
+  <outline>
+    <contour>
+      <point x="153" y="0" type="line"/>
+      <point x="218" y="0" type="line"/>
+      <point x="263" y="257" type="line"/>
+      <point x="298" y="257" type="line"/>
+      <point x="510" y="0" type="line"/>
+      <point x="593" y="0" type="line"/>
+      <point x="593" y="4" type="line"/>
+      <point x="364" y="280" type="line"/>
+      <point x="685" y="576" type="line"/>
+      <point x="685" y="580" type="line"/>
+      <point x="598" y="580" type="line"/>
+      <point x="307" y="310" type="line"/>
+      <point x="272" y="310" type="line"/>
+      <point x="320" y="580" type="line"/>
+      <point x="83" y="580" type="line"/>
+      <point x="72" y="519" type="line"/>
+      <point x="244" y="519" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>hardsign-cy.sc</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>ka-cy.sc</string>
+    </dict>
+  </lib>
+</glyph>

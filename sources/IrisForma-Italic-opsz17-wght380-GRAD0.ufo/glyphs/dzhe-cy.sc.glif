@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dzhe-cy.sc" format="2">
+  <advance width="581"/>
+  <outline>
+    <contour>
+      <point x="181" y="-123" type="line"/>
+      <point x="264" y="-123" type="line"/>
+      <point x="286" y="0" type="line"/>
+      <point x="463" y="0" type="line"/>
+      <point x="565" y="580" type="line"/>
+      <point x="480" y="580" type="line"/>
+      <point x="391" y="78" type="line"/>
+      <point x="124" y="78" type="line"/>
+      <point x="213" y="580" type="line"/>
+      <point x="128" y="580" type="line"/>
+      <point x="26" y="0" type="line"/>
+      <point x="203" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>en-cy.sc</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=|</string>
+    </dict>
+  </lib>
+</glyph>

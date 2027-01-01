@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zhe-cy" format="2">
+  <advance width="891"/>
+  <unicode hex="0416"/>
+  <guideline x="555" y="350" angle="0"/>
+  <guideline x="565" y="359" angle="0"/>
+  <guideline x="565" y="337" angle="0"/>
+  <anchor x="388" y="0" name="bottom"/>
+  <anchor x="514" y="716" name="top"/>
+  <outline>
+    <contour>
+      <point x="-57" y="0" type="line"/>
+      <point x="96" y="0" type="line"/>
+      <point x="416" y="339" type="line"/>
+      <point x="392" y="339" type="line"/>
+      <point x="325" y="0" type="line"/>
+      <point x="450" y="0" type="line"/>
+      <point x="504" y="337" type="line"/>
+      <point x="478" y="332" type="line"/>
+      <point x="710" y="0" type="line"/>
+      <point x="855" y="0" type="line"/>
+      <point x="856" y="4" type="line"/>
+      <point x="609" y="344" type="line"/>
+      <point x="966" y="712" type="line"/>
+      <point x="967" y="716" type="line"/>
+      <point x="814" y="716" type="line"/>
+      <point x="482" y="357" type="line"/>
+      <point x="508" y="362" type="line"/>
+      <point x="576" y="716" type="line"/>
+      <point x="451" y="716" type="line"/>
+      <point x="396" y="364" type="line"/>
+      <point x="420" y="364" type="line"/>
+      <point x="214" y="716" type="line"/>
+      <point x="71" y="716" type="line"/>
+      <point x="70" y="712" type="line"/>
+      <point x="292" y="358" type="line"/>
+      <point x="-56" y="4" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=|</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>Ka-cy</string>
+    </dict>
+  </lib>
+</glyph>

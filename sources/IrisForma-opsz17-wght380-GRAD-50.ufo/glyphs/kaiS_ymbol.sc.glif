@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kaiSymbol.sc" format="2">
+  <advance width="524"/>
+  <outline>
+    <contour>
+      <point x="82" y="0" type="line"/>
+      <point x="147" y="0" type="line"/>
+      <point x="147" y="580" type="line"/>
+      <point x="82" y="580" type="line"/>
+    </contour>
+    <contour>
+      <point x="117" y="146" type="line"/>
+      <point x="505" y="576" type="line"/>
+      <point x="505" y="580" type="line"/>
+      <point x="433" y="580" type="line"/>
+      <point x="117" y="222" type="line"/>
+    </contour>
+    <contour>
+      <point x="233" y="299" type="line"/>
+      <point x="424" y="32" type="line"/>
+      <point x="294" y="-216" type="line"/>
+      <point x="357" y="-216" type="line"/>
+      <point x="492" y="40" type="line"/>
+      <point x="492" y="44" type="line"/>
+      <point x="278" y="345" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=kappa.sc</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=kappa.sc</string>
+    </dict>
+  </lib>
+</glyph>

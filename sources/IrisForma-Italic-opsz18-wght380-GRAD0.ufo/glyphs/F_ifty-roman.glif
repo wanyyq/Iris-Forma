@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Fifty-roman" format="2">
+  <advance width="617"/>
+  <unicode hex="216C"/>
+  <outline>
+    <contour>
+      <point x="-19" y="0" type="line"/>
+      <point x="544" y="0" type="line"/>
+      <point x="584" y="228" type="line"/>
+      <point x="500" y="228" type="line"/>
+      <point x="474" y="81" type="line"/>
+      <point x="209" y="81" type="line"/>
+      <point x="305" y="635" type="line"/>
+      <point x="435" y="635" type="line"/>
+      <point x="450" y="716" type="line"/>
+      <point x="106" y="716" type="line"/>
+      <point x="91" y="635" type="line"/>
+      <point x="221" y="635" type="line"/>
+      <point x="123" y="81" type="line"/>
+      <point x="-5" y="81" type="line"/>
+    </contour>
+  </outline>
+</glyph>

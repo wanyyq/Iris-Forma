@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ge-cy.loclBGR" format="2">
+  <advance width="480"/>
+  <outline>
+    <contour>
+      <point x="237" y="-16" type="curve" smooth="yes"/>
+      <point x="352" y="-16"/>
+      <point x="435" y="49"/>
+      <point x="456" y="147" type="curve"/>
+      <point x="358" y="174" type="line"/>
+      <point x="337" y="115"/>
+      <point x="301" y="81"/>
+      <point x="240" y="81" type="curve" smooth="yes"/>
+      <point x="169" y="81"/>
+      <point x="145" y="104"/>
+      <point x="145" y="136" type="curve" smooth="yes"/>
+      <point x="145" y="175"/>
+      <point x="175" y="192"/>
+      <point x="239" y="212" type="curve" smooth="yes"/>
+      <point x="290" y="228" type="line" smooth="yes"/>
+      <point x="386" y="258"/>
+      <point x="428" y="295"/>
+      <point x="428" y="388" type="curve" smooth="yes"/>
+      <point x="428" y="479"/>
+      <point x="357" y="542"/>
+      <point x="244" y="542" type="curve" smooth="yes"/>
+      <point x="145" y="542"/>
+      <point x="63" y="500"/>
+      <point x="35" y="400" type="curve"/>
+      <point x="127" y="372" type="line"/>
+      <point x="145" y="427"/>
+      <point x="178" y="445"/>
+      <point x="236" y="445" type="curve" smooth="yes"/>
+      <point x="287" y="445"/>
+      <point x="314" y="422"/>
+      <point x="314" y="392" type="curve" smooth="yes"/>
+      <point x="314" y="363"/>
+      <point x="309" y="336"/>
+      <point x="257" y="319" type="curve" smooth="yes"/>
+      <point x="201" y="301" type="line" smooth="yes"/>
+      <point x="107" y="271"/>
+      <point x="31" y="241"/>
+      <point x="31" y="137" type="curve" smooth="yes"/>
+      <point x="31" y="41"/>
+      <point x="109" y="-16"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>s</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ustraightstroke-cy" format="2">
+  <advance width="490"/>
+  <unicode hex="04B1"/>
+  <guideline x="219" y="98" angle="0"/>
+  <outline>
+    <contour>
+      <point x="116" y="-216" type="line"/>
+      <point x="201" y="-216" type="line"/>
+      <point x="239" y="0" type="line"/>
+      <point x="273" y="65" type="line"/>
+      <point x="294" y="98" type="line"/>
+      <point x="527" y="526" type="line"/>
+      <point x="438" y="526" type="line"/>
+      <point x="215" y="98" type="line"/>
+      <point x="212" y="98" type="line"/>
+      <point x="141" y="526" type="line"/>
+      <point x="55" y="526" type="line"/>
+      <point x="136" y="98" type="line"/>
+      <point x="145" y="65" type="line"/>
+      <point x="154" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="7" y="0" type="line"/>
+      <point x="385" y="0" type="line"/>
+      <point x="397" y="65" type="line"/>
+      <point x="19" y="65" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>ustraight-cy</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=|</string>
+    </dict>
+  </lib>
+</glyph>

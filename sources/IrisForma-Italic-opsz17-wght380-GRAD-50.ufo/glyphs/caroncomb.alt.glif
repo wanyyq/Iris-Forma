@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caroncomb.alt" format="2">
+  <anchor x="184" y="526" name="_topright"/>
+  <outline>
+    <contour>
+      <point x="202" y="587" type="line"/>
+      <point x="252" y="587" type="line"/>
+      <point x="309" y="776" type="line"/>
+      <point x="238" y="776" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>397</integer>
+    </dict>
+  </lib>
+</glyph>

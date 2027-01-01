@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ae.sc" format="2">
+  <advance width="892"/>
+  <anchor x="637" y="0" name="bottom"/>
+  <anchor x="606" y="580" name="top"/>
+  <outline>
+    <contour>
+      <point x="6" y="0" type="line"/>
+      <point x="160" y="0" type="line"/>
+      <point x="394" y="392" type="line"/>
+      <point x="424" y="457" type="line"/>
+      <point x="435" y="457" type="line"/>
+      <point x="435" y="0" type="line"/>
+      <point x="842" y="0" type="line"/>
+      <point x="842" y="122" type="line"/>
+      <point x="566" y="122" type="line"/>
+      <point x="566" y="458" type="line"/>
+      <point x="842" y="458" type="line"/>
+      <point x="842" y="580" type="line"/>
+      <point x="361" y="580" type="line"/>
+    </contour>
+    <contour>
+      <point x="516" y="241" type="line"/>
+      <point x="815" y="241" type="line"/>
+      <point x="815" y="363" type="line"/>
+      <point x="516" y="363" type="line"/>
+    </contour>
+    <contour>
+      <point x="364" y="130" type="line"/>
+      <point x="500" y="130" type="line"/>
+      <point x="500" y="252" type="line"/>
+      <point x="364" y="252" type="line"/>
+    </contour>
+    <contour>
+      <point x="168" y="130" type="line"/>
+      <point x="364" y="130" type="line"/>
+      <point x="364" y="252" type="line"/>
+      <point x="237" y="252" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>e.sc</string>
+    </dict>
+  </lib>
+</glyph>

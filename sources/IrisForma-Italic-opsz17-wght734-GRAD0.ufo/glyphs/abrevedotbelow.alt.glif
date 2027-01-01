@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="abrevedotbelow.alt" format="2">
+  <advance width="639"/>
+  <outline>
+    <component base="a.alt"/>
+    <component base="dotbelowcomb" xOffset="191"/>
+    <component base="brevecomb" xOffset="114"/>
+  </outline>
+</glyph>

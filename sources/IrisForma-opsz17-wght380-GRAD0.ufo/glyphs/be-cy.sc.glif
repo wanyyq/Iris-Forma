@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="be-cy.sc" format="2">
+  <advance width="532"/>
+  <outline>
+    <contour>
+      <point x="157" y="502" type="line"/>
+      <point x="440" y="502" type="line"/>
+      <point x="440" y="580" type="line"/>
+      <point x="72" y="580" type="line"/>
+      <point x="72" y="0" type="line"/>
+      <point x="292" y="0" type="line" smooth="yes"/>
+      <point x="400" y="0"/>
+      <point x="494" y="59"/>
+      <point x="494" y="174" type="curve" smooth="yes"/>
+      <point x="494" y="290"/>
+      <point x="399" y="347"/>
+      <point x="292" y="347" type="curve" smooth="yes"/>
+      <point x="117" y="347" type="line"/>
+      <point x="117" y="270" type="line"/>
+      <point x="296" y="270" type="line" smooth="yes"/>
+      <point x="366" y="270"/>
+      <point x="409" y="235"/>
+      <point x="409" y="174" type="curve" smooth="yes"/>
+      <point x="409" y="113"/>
+      <point x="366" y="78"/>
+      <point x="296" y="78" type="curve" smooth="yes"/>
+      <point x="157" y="78" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>en-cy.sc</string>
+    </dict>
+  </lib>
+</glyph>

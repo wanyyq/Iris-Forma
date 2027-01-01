@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightArrow" format="2">
+  <advance width="1074"/>
+  <unicode hex="2192"/>
+  <outline>
+    <contour>
+      <point x="810" y="94" type="line"/>
+      <point x="1027" y="310" type="line"/>
+      <point x="810" y="526" type="line"/>
+      <point x="810" y="360" type="line"/>
+      <point x="55" y="360" type="line"/>
+      <point x="55" y="260" type="line"/>
+      <point x="810" y="260" type="line"/>
+    </contour>
+  </outline>
+</glyph>

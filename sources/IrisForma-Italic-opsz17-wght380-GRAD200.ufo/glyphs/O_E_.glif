@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="OE" format="2">
+  <advance width="1123"/>
+  <unicode hex="0152"/>
+  <anchor x="515" y="0" name="bottom"/>
+  <anchor x="641" y="716" name="top"/>
+  <outline>
+    <contour>
+      <point x="341" y="-16" type="curve" smooth="yes"/>
+      <point x="445" y="-16"/>
+      <point x="536" y="26"/>
+      <point x="600" y="104" type="curve"/>
+      <point x="587" y="104" type="line"/>
+      <point x="569" y="0" type="line"/>
+      <point x="1024" y="0" type="line"/>
+      <point x="1043" y="111" type="line"/>
+      <point x="708" y="111" type="line"/>
+      <point x="796" y="605" type="line"/>
+      <point x="1131" y="605" type="line"/>
+      <point x="1150" y="716" type="line"/>
+      <point x="695" y="716" type="line"/>
+      <point x="674" y="597" type="line"/>
+      <point x="689" y="597" type="line"/>
+      <point x="649" y="685"/>
+      <point x="556" y="732"/>
+      <point x="443" y="732" type="curve" smooth="yes"/>
+      <point x="201" y="732"/>
+      <point x="42" y="524"/>
+      <point x="42" y="294" type="curve" smooth="yes"/>
+      <point x="42" y="106"/>
+      <point x="157" y="-16"/>
+    </contour>
+    <contour>
+      <point x="357" y="87" type="curve" smooth="yes"/>
+      <point x="250" y="87"/>
+      <point x="173" y="164"/>
+      <point x="173" y="306" type="curve" smooth="yes"/>
+      <point x="173" y="474"/>
+      <point x="277" y="626"/>
+      <point x="446" y="626" type="curve" smooth="yes"/>
+      <point x="550" y="626"/>
+      <point x="632" y="549"/>
+      <point x="632" y="406" type="curve" smooth="yes"/>
+      <point x="632" y="239"/>
+      <point x="523" y="87"/>
+    </contour>
+    <contour>
+      <point x="684" y="309" type="line"/>
+      <point x="1048" y="309" type="line"/>
+      <point x="1071" y="420" type="line"/>
+      <point x="707" y="420" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>E</string>
+    </dict>
+  </lib>
+</glyph>

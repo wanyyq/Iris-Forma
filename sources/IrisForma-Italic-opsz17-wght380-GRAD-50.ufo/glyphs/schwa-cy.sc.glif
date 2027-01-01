@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="schwa-cy.sc" format="2">
+  <advance width="633"/>
+  <anchor x="351" y="580" name="top"/>
+  <outline>
+    <contour>
+      <point x="52" y="240" type="curve" smooth="yes"/>
+      <point x="52" y="79"/>
+      <point x="135" y="-16"/>
+      <point x="294" y="-16" type="curve" smooth="yes"/>
+      <point x="461" y="-16"/>
+      <point x="588" y="115"/>
+      <point x="588" y="338" type="curve" smooth="yes"/>
+      <point x="588" y="500"/>
+      <point x="503" y="596"/>
+      <point x="351" y="596" type="curve" smooth="yes"/>
+      <point x="239" y="596"/>
+      <point x="147" y="542"/>
+      <point x="103" y="451" type="curve"/>
+      <point x="162" y="428" type="line"/>
+      <point x="200" y="502"/>
+      <point x="273" y="535"/>
+      <point x="344" y="535" type="curve" smooth="yes"/>
+      <point x="458" y="535"/>
+      <point x="525" y="471"/>
+      <point x="525" y="325" type="curve" smooth="yes"/>
+      <point x="525" y="157"/>
+      <point x="427" y="45"/>
+      <point x="296" y="45" type="curve" smooth="yes"/>
+      <point x="185" y="45"/>
+      <point x="107" y="107"/>
+      <point x="113" y="246" type="curve"/>
+      <point x="535" y="246" type="line"/>
+      <point x="544" y="302" type="line"/>
+      <point x="59" y="302" type="line"/>
+      <point x="56" y="285"/>
+      <point x="52" y="260"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>o.sc</string>
+    </dict>
+  </lib>
+</glyph>

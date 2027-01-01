@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturnedabovecomb" format="2">
+  <unicode hex="0312"/>
+  <anchor x="202" y="526" name="_top"/>
+  <anchor x="202" y="825" name="top"/>
+  <outline>
+    <contour>
+      <point x="249" y="842" type="line"/>
+      <point x="193" y="737" type="line" smooth="yes"/>
+      <point x="183" y="717"/>
+      <point x="152" y="653"/>
+      <point x="140" y="630" type="curve"/>
+      <point x="154" y="630"/>
+      <point x="211" y="630"/>
+      <point x="221" y="630" type="curve"/>
+      <point x="224" y="639"/>
+      <point x="231" y="656"/>
+      <point x="242" y="683" type="curve" smooth="yes"/>
+      <point x="253" y="709"/>
+      <point x="257" y="719"/>
+      <point x="260" y="726" type="curve" smooth="yes"/>
+      <point x="308" y="842" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>commaaccentcomb</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>402</integer>
+    </dict>
+  </lib>
+</glyph>

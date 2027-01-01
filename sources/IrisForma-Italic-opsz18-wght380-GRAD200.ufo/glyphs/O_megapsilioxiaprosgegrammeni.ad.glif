@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omegapsilioxiaprosgegrammeni.ad" format="2">
+  <advance width="1342"/>
+  <outline>
+    <component base="Omega" xOffset="278"/>
+    <component base="psilioxia.case" xOffset="-64"/>
+    <component base="prosgegrammeni" xOffset="1046"/>
+  </outline>
+</glyph>

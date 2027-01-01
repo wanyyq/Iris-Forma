@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="softsign-cy" format="2">
+  <advance width="506"/>
+  <unicode hex="044C"/>
+  <outline>
+    <contour>
+      <point x="202" y="526" type="line"/>
+      <point x="118" y="526" type="line"/>
+      <point x="26" y="0" type="line"/>
+      <point x="250" y="0" type="line" smooth="yes"/>
+      <point x="380" y="0"/>
+      <point x="459" y="69"/>
+      <point x="459" y="187" type="curve" smooth="yes"/>
+      <point x="459" y="284"/>
+      <point x="395" y="341"/>
+      <point x="291" y="341" type="curve" smooth="yes"/>
+      <point x="133" y="341" type="line"/>
+      <point x="119" y="264" type="line"/>
+      <point x="284" y="264" type="line" smooth="yes"/>
+      <point x="339" y="264"/>
+      <point x="373" y="234"/>
+      <point x="373" y="181" type="curve" smooth="yes"/>
+      <point x="373" y="116"/>
+      <point x="331" y="77"/>
+      <point x="263" y="77" type="curve" smooth="yes"/>
+      <point x="123" y="77" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>en-cy</string>
+    </dict>
+  </lib>
+</glyph>

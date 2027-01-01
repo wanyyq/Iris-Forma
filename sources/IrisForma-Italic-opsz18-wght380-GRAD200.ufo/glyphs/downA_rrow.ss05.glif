@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="downArrow.ss05" format="2">
+  <advance width="644"/>
+  <outline>
+    <contour>
+      <point x="324" y="8" type="line"/>
+      <point x="578" y="260" type="line"/>
+      <point x="514" y="324" type="line"/>
+      <point x="370" y="179" type="line"/>
+      <point x="369" y="179" type="line"/>
+      <point x="369" y="708" type="line"/>
+      <point x="279" y="708" type="line"/>
+      <point x="279" y="179" type="line"/>
+      <point x="278" y="179" type="line"/>
+      <point x="128" y="324" type="line"/>
+      <point x="67" y="260" type="line"/>
+    </contour>
+  </outline>
+</glyph>

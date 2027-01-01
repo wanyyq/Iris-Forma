@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upArrow.ss05" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="278" y="8" type="line"/>
+      <point x="368" y="8" type="line"/>
+      <point x="368" y="537" type="line"/>
+      <point x="369" y="537" type="line"/>
+      <point x="516" y="392" type="line"/>
+      <point x="580" y="456" type="line"/>
+      <point x="323" y="708" type="line"/>
+      <point x="64" y="452" type="line"/>
+      <point x="130" y="392" type="line"/>
+      <point x="277" y="537" type="line"/>
+      <point x="278" y="537" type="line"/>
+    </contour>
+  </outline>
+</glyph>

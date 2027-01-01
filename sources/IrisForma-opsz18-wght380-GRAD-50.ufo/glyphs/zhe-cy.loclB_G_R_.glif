@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zhe-cy.loclBGR" format="2">
+  <advance width="737"/>
+  <outline>
+    <contour>
+      <point x="18" y="0" type="line"/>
+      <point x="93" y="0" type="line"/>
+      <point x="302" y="229" type="line"/>
+      <point x="336" y="229" type="line"/>
+      <point x="336" y="0" type="line"/>
+      <point x="400" y="0" type="line"/>
+      <point x="400" y="229" type="line"/>
+      <point x="437" y="229" type="line"/>
+      <point x="644" y="0" type="line"/>
+      <point x="719" y="0" type="line"/>
+      <point x="719" y="4" type="line"/>
+      <point x="486" y="258" type="line"/>
+      <point x="708" y="506" type="line"/>
+      <point x="708" y="510" type="line"/>
+      <point x="633" y="510" type="line"/>
+      <point x="438" y="288" type="line"/>
+      <point x="400" y="288" type="line"/>
+      <point x="400" y="716" type="line"/>
+      <point x="336" y="716" type="line"/>
+      <point x="336" y="288" type="line"/>
+      <point x="302" y="288" type="line"/>
+      <point x="104" y="510" type="line"/>
+      <point x="29" y="510" type="line"/>
+      <point x="29" y="506" type="line"/>
+      <point x="252" y="258" type="line"/>
+      <point x="18" y="4" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>zhe-cy</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>zhe-cy</string>
+    </dict>
+  </lib>
+</glyph>

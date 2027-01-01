@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lowernumeral-greek" format="2">
+  <advance width="290"/>
+  <unicode hex="0375"/>
+  <outline>
+    <contour>
+      <point x="-11" y="-98" type="line"/>
+      <point x="100" y="-98" type="line"/>
+      <point x="219" y="133" type="line"/>
+      <point x="142" y="133" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=acute</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=acute</string>
+    </dict>
+  </lib>
+</glyph>

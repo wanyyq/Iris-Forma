@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="southEastArrow" format="2">
+  <advance width="762"/>
+  <unicode hex="2198"/>
+  <outline>
+    <contour>
+      <point x="449" y="3" type="line"/>
+      <point x="733" y="3" type="line"/>
+      <point x="733" y="291" type="line"/>
+      <point x="623" y="178" type="line"/>
+      <point x="66" y="736" type="line"/>
+      <point x="2" y="670" type="line"/>
+      <point x="557" y="113" type="line"/>
+    </contour>
+  </outline>
+</glyph>

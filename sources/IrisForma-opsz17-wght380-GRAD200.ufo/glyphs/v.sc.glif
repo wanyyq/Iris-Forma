@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="v.sc" format="2">
+  <advance width="543"/>
+  <anchor x="271" y="0" name="bottom"/>
+  <anchor x="271" y="580" name="top"/>
+  <outline>
+    <contour>
+      <point x="217" y="0" type="line"/>
+      <point x="320" y="0" type="line"/>
+      <point x="539" y="580" type="line"/>
+      <point x="425" y="580" type="line"/>
+      <point x="276" y="173" type="line"/>
+      <point x="274" y="145" type="line"/>
+      <point x="270" y="145" type="line"/>
+      <point x="266" y="173" type="line"/>
+      <point x="123" y="580" type="line"/>
+      <point x="4" y="580" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,39 @@
+familyName: Iris Forma
+
+sources:
+  - IrisForma.designspace
+  - IrisForma-Italic.designspace
+
+recipe:
+  ../fonts/.intermediate/IrisForma[GRAD,opsz,wght].ttf:
+    - source: IrisForma.designspace
+    - operation: buildVariable
+      args: --no-auto-use-my-metrics
+    - operation: fix
+      args: --skip-fvar-instances
+    - operation: hbsubset
+    - operation: exec
+      # Executed when venv is active, so requirements.txt will be available
+      exe: python
+      args: ../scripts/internal/set-overlap-bits.py $in --output $out
+    - operation: exec
+      exe: python
+      args: ../scripts/fontvi.py $in --output $out
+    - postprocess: buildStat
+      args: --src STAT.yaml
+  ../fonts/.intermediate/IrisForma-Italic[GRAD,opsz,wght].ttf:
+    - source: IrisForma-Italic.designspace
+    - operation: buildVariable
+      args: --no-auto-use-my-metrics
+    - operation: fix
+      args: --skip-fvar-instances
+    - operation: hbsubset
+    - operation: exec
+      # Executed when venv is active, so requirements.txt will be available
+      exe: python
+      args: ../scripts/internal/set-overlap-bits.py $in --output $out
+    - operation: exec
+      exe: python
+      args: ../scripts/fontvi.py $in --output $out
+    - postprocess: buildStat
+      args: --src STAT.yaml

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="De-cy.loclBGR" format="2">
+  <advance width="686"/>
+  <outline>
+    <contour>
+      <point x="26" y="-152" type="line"/>
+      <point x="91" y="-152" type="line"/>
+      <point x="91" y="0" type="line"/>
+      <point x="595" y="0" type="line"/>
+      <point x="595" y="-152" type="line"/>
+      <point x="660" y="-152" type="line"/>
+      <point x="660" y="61" type="line"/>
+      <point x="602" y="61" type="line"/>
+      <point x="382" y="716" type="line"/>
+      <point x="305" y="716" type="line"/>
+      <point x="83" y="61" type="line"/>
+      <point x="26" y="61" type="line"/>
+    </contour>
+    <contour>
+      <point x="152" y="61" type="line"/>
+      <point x="312" y="549" type="line"/>
+      <point x="339" y="638" type="line"/>
+      <point x="349" y="638" type="line"/>
+      <point x="376" y="549" type="line"/>
+      <point x="532" y="61" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=|</string>
+    </dict>
+  </lib>
+</glyph>

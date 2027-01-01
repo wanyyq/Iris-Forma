@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tugrik" format="2">
+  <advance width="527"/>
+  <unicode hex="20AE"/>
+  <outline>
+    <contour>
+      <point x="206" y="0" type="line"/>
+      <point x="321" y="0" type="line"/>
+      <point x="321" y="655" type="line"/>
+      <point x="206" y="655" type="line"/>
+    </contour>
+    <contour>
+      <point x="16" y="605" type="line"/>
+      <point x="510" y="605" type="line"/>
+      <point x="510" y="716" type="line"/>
+      <point x="16" y="716" type="line"/>
+    </contour>
+    <contour>
+      <point x="91" y="76" type="line"/>
+      <point x="260" y="181" type="line"/>
+      <point x="268" y="181" type="line"/>
+      <point x="435" y="288" type="line"/>
+      <point x="435" y="394" type="line"/>
+      <point x="268" y="288" type="line"/>
+      <point x="261" y="288" type="line"/>
+      <point x="91" y="182" type="line"/>
+    </contour>
+    <contour>
+      <point x="91" y="263" type="line"/>
+      <point x="258" y="367" type="line"/>
+      <point x="265" y="367" type="line"/>
+      <point x="435" y="474" type="line"/>
+      <point x="435" y="580" type="line"/>
+      <point x="268" y="476" type="line"/>
+      <point x="261" y="476" type="line"/>
+      <point x="91" y="369" type="line"/>
+    </contour>
+  </outline>
+</glyph>

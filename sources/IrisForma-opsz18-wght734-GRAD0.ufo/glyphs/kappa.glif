@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kappa" format="2">
+  <advance width="557"/>
+  <unicode hex="03BA"/>
+  <outline>
+    <contour>
+      <point x="232" y="270" type="line"/>
+      <point x="399" y="0" type="line"/>
+      <point x="554" y="0" type="line"/>
+      <point x="554" y="8" type="line"/>
+      <point x="322" y="359" type="line"/>
+    </contour>
+    <contour>
+      <point x="63" y="0" type="line"/>
+      <point x="194" y="0" type="line"/>
+      <point x="194" y="510" type="line"/>
+      <point x="63" y="510" type="line"/>
+    </contour>
+    <contour>
+      <point x="128" y="93" type="line"/>
+      <point x="545" y="502" type="line"/>
+      <point x="545" y="510" type="line"/>
+      <point x="384" y="510" type="line"/>
+      <point x="128" y="253" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=k</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=k</string>
+    </dict>
+  </lib>
+</glyph>

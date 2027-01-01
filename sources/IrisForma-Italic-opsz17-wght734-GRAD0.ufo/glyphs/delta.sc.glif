@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="delta.sc" format="2">
+  <advance width="612"/>
+  <outline>
+    <contour>
+      <point x="-18" y="0" type="line"/>
+      <point x="539" y="0" type="line"/>
+      <point x="549" y="60" type="line"/>
+      <point x="433" y="580" type="line"/>
+      <point x="285" y="580" type="line"/>
+      <point x="-7" y="61" type="line"/>
+    </contour>
+    <contour>
+      <point x="163" y="120" type="line"/>
+      <point x="301" y="369" type="line"/>
+      <point x="331" y="435" type="line"/>
+      <point x="338" y="435" type="line"/>
+      <point x="346" y="371" type="line"/>
+      <point x="394" y="120" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=a.sc+30</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=a.sc+30</string>
+    </dict>
+  </lib>
+</glyph>

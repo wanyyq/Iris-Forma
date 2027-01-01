@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kahook-cy" format="2">
+  <advance width="678"/>
+  <unicode hex="04C3"/>
+  <outline>
+    <contour>
+      <point x="344" y="-159" type="curve" smooth="yes"/>
+      <point x="506" y="-124"/>
+      <point x="609" y="-6"/>
+      <point x="609" y="150" type="curve" smooth="yes"/>
+      <point x="609" y="283"/>
+      <point x="530" y="349"/>
+      <point x="400" y="369" type="curve"/>
+      <point x="716" y="708" type="line"/>
+      <point x="717" y="716" type="line"/>
+      <point x="548" y="716" type="line"/>
+      <point x="251" y="380" type="line"/>
+      <point x="243" y="380" type="line"/>
+      <point x="302" y="716" type="line"/>
+      <point x="167" y="716" type="line"/>
+      <point x="41" y="0" type="line"/>
+      <point x="176" y="0" type="line"/>
+      <point x="226" y="285" type="line"/>
+      <point x="262" y="285" type="line" smooth="yes"/>
+      <point x="359" y="285"/>
+      <point x="473" y="261"/>
+      <point x="473" y="142" type="curve" smooth="yes"/>
+      <point x="473" y="54"/>
+      <point x="418" y="-18"/>
+      <point x="327" y="-36" type="curve" smooth="yes"/>
+      <point x="310" y="-40"/>
+      <point x="291" y="-42"/>
+      <point x="271" y="-41" type="curve"/>
+      <point x="279" y="-168" type="line"/>
+      <point x="302" y="-166"/>
+      <point x="323" y="-163"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>En-cy</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ereversed-cy" format="2">
+  <advance width="709"/>
+  <unicode hex="042D"/>
+  <anchor x="336" y="716" name="top"/>
+  <outline>
+    <contour>
+      <point x="672" y="358" type="curve" smooth="yes"/>
+      <point x="672" y="598"/>
+      <point x="529" y="732"/>
+      <point x="350" y="732" type="curve" smooth="yes"/>
+      <point x="195" y="732"/>
+      <point x="84" y="656"/>
+      <point x="37" y="506" type="curve"/>
+      <point x="144" y="476" type="line"/>
+      <point x="180" y="577"/>
+      <point x="243" y="618"/>
+      <point x="345" y="618" type="curve" smooth="yes"/>
+      <point x="464" y="618"/>
+      <point x="545" y="521"/>
+      <point x="545" y="362" type="curve" smooth="yes"/>
+      <point x="545" y="196"/>
+      <point x="462" y="98"/>
+      <point x="346" y="98" type="curve" smooth="yes"/>
+      <point x="238" y="98"/>
+      <point x="177" y="156"/>
+      <point x="148" y="256" type="curve"/>
+      <point x="38" y="217" type="line"/>
+      <point x="74" y="77"/>
+      <point x="180" y="-16"/>
+      <point x="335" y="-16" type="curve" smooth="yes"/>
+      <point x="542" y="-16"/>
+      <point x="672" y="119"/>
+    </contour>
+    <contour>
+      <point x="614" y="415" type="line"/>
+      <point x="239" y="415" type="line"/>
+      <point x="239" y="299" type="line"/>
+      <point x="614" y="299" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O-cy</string>
+    </dict>
+  </lib>
+</glyph>

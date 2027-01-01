@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four.tf" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="26" y="130" type="line"/>
+      <point x="562" y="130" type="line"/>
+      <point x="562" y="252" type="line"/>
+      <point x="165" y="252" type="line"/>
+      <point x="341" y="520" type="line"/>
+      <point x="349" y="520" type="line"/>
+      <point x="349" y="0" type="line"/>
+      <point x="478" y="0" type="line"/>
+      <point x="478" y="716" type="line"/>
+      <point x="338" y="716" type="line"/>
+      <point x="26" y="235" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
+      <string>=600</string>
+    </dict>
+  </lib>
+</glyph>

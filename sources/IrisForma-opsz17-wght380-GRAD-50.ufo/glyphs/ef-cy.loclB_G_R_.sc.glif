@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ef-cy.loclBGR.sc" format="2">
+  <advance width="700"/>
+  <outline>
+    <contour>
+      <point x="319" y="-78" type="line"/>
+      <point x="384" y="-78" type="line"/>
+      <point x="384" y="643" type="line"/>
+      <point x="319" y="643" type="line"/>
+    </contour>
+    <contour>
+      <point x="49" y="296" type="curve" smooth="yes"/>
+      <point x="49" y="114"/>
+      <point x="163" y="7"/>
+      <point x="349" y="7" type="curve" smooth="yes"/>
+      <point x="536" y="7"/>
+      <point x="651" y="119"/>
+      <point x="651" y="297" type="curve" smooth="yes"/>
+      <point x="651" y="475"/>
+      <point x="540" y="574"/>
+      <point x="351" y="574" type="curve" smooth="yes"/>
+      <point x="162" y="574"/>
+      <point x="49" y="478"/>
+    </contour>
+    <contour>
+      <point x="115" y="298" type="curve" smooth="yes"/>
+      <point x="115" y="434"/>
+      <point x="188" y="520"/>
+      <point x="350" y="520" type="curve" smooth="yes"/>
+      <point x="512" y="520"/>
+      <point x="585" y="433"/>
+      <point x="585" y="298" type="curve" smooth="yes"/>
+      <point x="585" y="145"/>
+      <point x="501" y="61"/>
+      <point x="348" y="61" type="curve" smooth="yes"/>
+      <point x="195" y="61"/>
+      <point x="115" y="146"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>ef-cy.sc</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=|</string>
+    </dict>
+  </lib>
+</glyph>

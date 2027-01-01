@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tse-cy" format="2">
+  <advance width="593"/>
+  <unicode hex="0446"/>
+  <outline>
+    <contour>
+      <point x="472" y="-152" type="line"/>
+      <point x="553" y="-152" type="line"/>
+      <point x="553" y="77" type="line"/>
+      <point x="480" y="77" type="line"/>
+      <point x="480" y="526" type="line"/>
+      <point x="396" y="526" type="line"/>
+      <point x="396" y="77" type="line"/>
+      <point x="156" y="77" type="line"/>
+      <point x="156" y="526" type="line"/>
+      <point x="72" y="526" type="line"/>
+      <point x="72" y="0" type="line"/>
+      <point x="472" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>en-cy</string>
+    </dict>
+  </lib>
+</glyph>

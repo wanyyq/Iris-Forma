@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zhe-cy" format="2">
+  <advance width="727"/>
+  <unicode hex="0436"/>
+  <anchor x="364" y="0" name="bottom"/>
+  <anchor x="708" y="0" name="bottomright"/>
+  <anchor x="363" y="510" name="top"/>
+  <outline>
+    <contour>
+      <point x="-7" y="0" type="line"/>
+      <point x="136" y="0" type="line"/>
+      <point x="345" y="257" type="line"/>
+      <point x="306" y="257" type="line"/>
+      <point x="306" y="0" type="line"/>
+      <point x="420" y="0" type="line"/>
+      <point x="420" y="257" type="line"/>
+      <point x="378" y="257" type="line"/>
+      <point x="588" y="0" type="line"/>
+      <point x="734" y="0" type="line"/>
+      <point x="734" y="4" type="line"/>
+      <point x="507" y="270" type="line"/>
+      <point x="723" y="506" type="line"/>
+      <point x="723" y="510" type="line"/>
+      <point x="580" y="510" type="line"/>
+      <point x="381" y="279" type="line"/>
+      <point x="420" y="279" type="line"/>
+      <point x="420" y="510" type="line"/>
+      <point x="306" y="510" type="line"/>
+      <point x="306" y="279" type="line"/>
+      <point x="345" y="279" type="line"/>
+      <point x="147" y="510" type="line"/>
+      <point x="4" y="510" type="line"/>
+      <point x="4" y="506" type="line"/>
+      <point x="219" y="270" type="line"/>
+      <point x="-7" y="4" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=|</string>
+    </dict>
+  </lib>
+</glyph>

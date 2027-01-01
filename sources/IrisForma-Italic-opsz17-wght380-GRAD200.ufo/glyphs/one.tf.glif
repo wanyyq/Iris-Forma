@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.tf" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="253" y="0" type="line"/>
+      <point x="374" y="0" type="line"/>
+      <point x="500" y="716" type="line"/>
+      <point x="410" y="716" type="line"/>
+      <point x="162" y="570" type="line"/>
+      <point x="162" y="447" type="line"/>
+      <point x="352" y="562" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
+      <string>=600</string>
+    </dict>
+  </lib>
+</glyph>

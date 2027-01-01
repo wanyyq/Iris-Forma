@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lambda" format="2">
+  <advance width="642"/>
+  <unicode hex="039B"/>
+  <outline>
+    <contour>
+      <point x="14" y="0" type="line"/>
+      <point x="105" y="0" type="line"/>
+      <point x="292" y="536" type="line"/>
+      <point x="319" y="613" type="line"/>
+      <point x="323" y="613" type="line"/>
+      <point x="349" y="536" type="line"/>
+      <point x="536" y="0" type="line"/>
+      <point x="628" y="0" type="line"/>
+      <point x="368" y="716" type="line"/>
+      <point x="273" y="716" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=A</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=A</string>
+    </dict>
+  </lib>
+</glyph>

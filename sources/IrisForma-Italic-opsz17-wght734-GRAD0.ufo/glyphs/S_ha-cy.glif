@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Sha-cy" format="2">
+  <advance width="955"/>
+  <unicode hex="0428"/>
+  <anchor x="430" y="0" name="bottom"/>
+  <anchor x="556" y="716" name="top"/>
+  <outline>
+    <contour>
+      <point x="41" y="0" type="line"/>
+      <point x="822" y="0" type="line"/>
+      <point x="948" y="716" type="line"/>
+      <point x="813" y="716" type="line"/>
+      <point x="709" y="128" type="line"/>
+      <point x="521" y="128" type="line"/>
+      <point x="625" y="716" type="line"/>
+      <point x="490" y="716" type="line"/>
+      <point x="386" y="128" type="line"/>
+      <point x="198" y="128" type="line"/>
+      <point x="302" y="716" type="line"/>
+      <point x="167" y="716" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>En-cy</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=|</string>
+    </dict>
+  </lib>
+</glyph>

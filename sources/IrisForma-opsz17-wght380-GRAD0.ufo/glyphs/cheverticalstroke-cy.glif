@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cheverticalstroke-cy" format="2">
+  <advance width="530"/>
+  <unicode hex="04B9"/>
+  <outline>
+    <contour>
+      <point x="259" y="169" type="curve" smooth="yes"/>
+      <point x="317" y="169"/>
+      <point x="358" y="193"/>
+      <point x="374" y="211" type="curve"/>
+      <point x="374" y="0" type="line"/>
+      <point x="458" y="0" type="line"/>
+      <point x="458" y="526" type="line"/>
+      <point x="374" y="526" type="line"/>
+      <point x="374" y="296" type="line"/>
+      <point x="358" y="273"/>
+      <point x="326" y="246"/>
+      <point x="264" y="246" type="curve" smooth="yes"/>
+      <point x="181" y="246"/>
+      <point x="137" y="297"/>
+      <point x="137" y="365" type="curve" smooth="yes"/>
+      <point x="137" y="526" type="line"/>
+      <point x="53" y="526" type="line"/>
+      <point x="53" y="353" type="line" smooth="yes"/>
+      <point x="53" y="250"/>
+      <point x="117" y="169"/>
+    </contour>
+    <contour>
+      <point x="222" y="57" type="line"/>
+      <point x="293" y="57" type="line"/>
+      <point x="293" y="378" type="line"/>
+      <point x="222" y="378" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>che-cy</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>che-cy</string>
+    </dict>
+  </lib>
+</glyph>

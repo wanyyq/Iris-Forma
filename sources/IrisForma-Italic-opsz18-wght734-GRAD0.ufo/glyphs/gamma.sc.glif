@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gamma.sc" format="2">
+  <advance width="504"/>
+  <outline>
+    <contour>
+      <point x="30" y="0" type="line"/>
+      <point x="161" y="0" type="line"/>
+      <point x="243" y="458" type="line"/>
+      <point x="515" y="458" type="line"/>
+      <point x="536" y="580" type="line"/>
+      <point x="133" y="580" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=f.sc</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=f.sc</string>
+    </dict>
+  </lib>
+</glyph>

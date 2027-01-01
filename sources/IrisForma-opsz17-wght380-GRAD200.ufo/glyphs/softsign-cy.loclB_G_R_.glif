@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="softsign-cy.loclBGR" format="2">
+  <advance width="510"/>
+  <outline>
+    <contour>
+      <point x="275" y="-16" type="curve" smooth="yes"/>
+      <point x="421" y="-16"/>
+      <point x="493" y="62"/>
+      <point x="493" y="185" type="curve" smooth="yes"/>
+      <point x="493" y="316"/>
+      <point x="404" y="386"/>
+      <point x="304" y="386" type="curve" smooth="yes"/>
+      <point x="234" y="386"/>
+      <point x="198" y="362"/>
+      <point x="177" y="341" type="curve"/>
+      <point x="177" y="526" type="line"/>
+      <point x="58" y="526" type="line"/>
+      <point x="58" y="185" type="line"/>
+      <point x="58" y="62"/>
+      <point x="136" y="-16"/>
+    </contour>
+    <contour>
+      <point x="274" y="86" type="curve" smooth="yes"/>
+      <point x="213" y="86"/>
+      <point x="177" y="125"/>
+      <point x="177" y="183" type="curve"/>
+      <point x="177" y="246" type="line"/>
+      <point x="205" y="271"/>
+      <point x="228" y="291"/>
+      <point x="264" y="291" type="curve" smooth="yes"/>
+      <point x="332" y="291"/>
+      <point x="374" y="251"/>
+      <point x="374" y="190" type="curve" smooth="yes"/>
+      <point x="374" y="127"/>
+      <point x="335" y="86"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>u</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>softsign-cy</string>
+    </dict>
+  </lib>
+</glyph>

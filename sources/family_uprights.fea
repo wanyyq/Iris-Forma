@@ -1,0 +1,46 @@
+# Prefix: Languagesystems
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+languagesystem cyrl dflt;
+languagesystem grek dflt;
+
+languagesystem latn ROM;
+languagesystem latn MOL;
+languagesystem latn CAT;
+languagesystem latn NLD;
+languagesystem latn SKS;
+languagesystem latn LSM;
+languagesystem latn NSM;
+languagesystem latn ISM;
+languagesystem latn AZE;
+languagesystem latn CRT;
+languagesystem latn GAG;
+languagesystem latn KAZ;
+languagesystem latn TAT;
+languagesystem latn TRK;
+languagesystem cyrl BGR;
+languagesystem cyrl BSH;
+languagesystem cyrl CHU;
+languagesystem cyrl SRB;
+languagesystem latn HYE;
+languagesystem cyrl HYE;
+languagesystem grek HYE;
+
+
+include(family.fea);
+
+feature ss03 {
+    featureNames {
+        name "Thin Numbers";
+        name 1 "Thin Numbers";
+    };
+
+} ss03;
+
+feature calt {
+} calt;
+
+feature kern {
+    # Automatic Code
+
+} kern;

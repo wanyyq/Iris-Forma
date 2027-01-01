@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ia-cy.sc" format="2">
+  <advance width="571"/>
+  <anchor x="349" y="580" name="top"/>
+  <outline>
+    <contour>
+      <point x="76" y="382" type="curve" smooth="yes"/>
+      <point x="76" y="262"/>
+      <point x="194" y="209"/>
+      <point x="273" y="209" type="curve"/>
+      <point x="416" y="209" type="line"/>
+      <point x="434" y="317" type="line"/>
+      <point x="282" y="317" type="line" smooth="yes"/>
+      <point x="228" y="317"/>
+      <point x="207" y="348"/>
+      <point x="207" y="392" type="curve" smooth="yes"/>
+      <point x="207" y="427"/>
+      <point x="242" y="466"/>
+      <point x="303" y="466" type="curve" smooth="yes"/>
+      <point x="403" y="466" type="line"/>
+      <point x="319" y="0" type="line"/>
+      <point x="450" y="0" type="line"/>
+      <point x="553" y="580" type="line"/>
+      <point x="316" y="580" type="line" smooth="yes"/>
+      <point x="175" y="580"/>
+      <point x="76" y="502"/>
+    </contour>
+    <contour>
+      <point x="-24" y="0" type="line"/>
+      <point x="126" y="0" type="line"/>
+      <point x="331" y="242" type="line"/>
+      <point x="203" y="257" type="line"/>
+      <point x="-24" y="8" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>en-cy.sc</string>
+    </dict>
+  </lib>
+</glyph>

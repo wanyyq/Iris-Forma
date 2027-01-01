@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tetse-cy" format="2">
+  <advance width="876"/>
+  <unicode hex="04B4"/>
+  <outline>
+    <contour>
+      <point x="279" y="660" type="line"/>
+      <point x="162" y="0" type="line"/>
+      <point x="666" y="0" type="line"/>
+      <point x="639" y="-152" type="line"/>
+      <point x="768" y="-152" type="line"/>
+      <point x="818" y="128" type="line"/>
+      <point x="738" y="128" type="line"/>
+      <point x="842" y="716" type="line"/>
+      <point x="707" y="716" type="line"/>
+      <point x="603" y="128" type="line"/>
+      <point x="320" y="128" type="line"/>
+      <point x="414" y="660" type="line"/>
+    </contour>
+    <contour>
+      <point x="571" y="588" type="line"/>
+      <point x="594" y="716" type="line"/>
+      <point x="104" y="716" type="line"/>
+      <point x="81" y="588" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>Te-cy</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>Tse-cy</string>
+    </dict>
+  </lib>
+</glyph>

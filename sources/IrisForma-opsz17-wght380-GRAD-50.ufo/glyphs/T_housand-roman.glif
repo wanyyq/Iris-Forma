@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Thousand-roman" format="2">
+  <advance width="1015"/>
+  <unicode hex="216F"/>
+  <outline>
+    <contour>
+      <point x="26" y="0" type="line"/>
+      <point x="345" y="0" type="line"/>
+      <point x="345" y="61" type="line"/>
+      <point x="233" y="61" type="line"/>
+      <point x="233" y="459" type="line"/>
+      <point x="233" y="611" type="line"/>
+      <point x="247" y="611" type="line"/>
+      <point x="471" y="0" type="line"/>
+      <point x="544" y="0" type="line"/>
+      <point x="768" y="611" type="line"/>
+      <point x="782" y="611" type="line"/>
+      <point x="782" y="459" type="line"/>
+      <point x="782" y="61" type="line"/>
+      <point x="670" y="61" type="line"/>
+      <point x="670" y="0" type="line"/>
+      <point x="989" y="0" type="line"/>
+      <point x="989" y="61" type="line"/>
+      <point x="843" y="61" type="line"/>
+      <point x="843" y="655" type="line"/>
+      <point x="989" y="655" type="line"/>
+      <point x="989" y="716" type="line"/>
+      <point x="736" y="716" type="line"/>
+      <point x="510" y="73" type="line"/>
+      <point x="506" y="73" type="line"/>
+      <point x="279" y="716" type="line"/>
+      <point x="26" y="716" type="line"/>
+      <point x="26" y="655" type="line"/>
+      <point x="172" y="655" type="line"/>
+      <point x="172" y="61" type="line"/>
+      <point x="26" y="61" type="line"/>
+    </contour>
+  </outline>
+</glyph>

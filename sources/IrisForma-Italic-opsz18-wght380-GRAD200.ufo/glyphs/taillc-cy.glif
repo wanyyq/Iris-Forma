@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="taillc-cy" format="2">
+  <advance width="626"/>
+  <outline>
+    <contour>
+      <point x="453" y="105" type="line"/>
+      <point x="436" y="0" type="line"/>
+      <point x="367" y="-152" type="line"/>
+      <point x="478" y="-152" type="line"/>
+      <point x="591" y="105" type="line"/>
+    </contour>
+  </outline>
+</glyph>

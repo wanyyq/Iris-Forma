@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresistonos" format="2">
+  <advance width="477"/>
+  <unicode hex="0385"/>
+  <anchor x="268" y="526" name="_top"/>
+  <outline>
+    <contour>
+      <point x="263" y="629" type="line"/>
+      <point x="312" y="629" type="line"/>
+      <point x="381" y="786" type="line"/>
+      <point x="308" y="786" type="line"/>
+    </contour>
+    <contour>
+      <point x="186" y="654" type="curve" smooth="yes"/>
+      <point x="213" y="654"/>
+      <point x="234" y="675"/>
+      <point x="234" y="702" type="curve" smooth="yes"/>
+      <point x="234" y="728"/>
+      <point x="213" y="749"/>
+      <point x="186" y="749" type="curve" smooth="yes"/>
+      <point x="160" y="749"/>
+      <point x="139" y="728"/>
+      <point x="139" y="702" type="curve" smooth="yes"/>
+      <point x="139" y="675"/>
+      <point x="160" y="654"/>
+    </contour>
+    <contour>
+      <point x="443" y="654" type="curve" smooth="yes"/>
+      <point x="470" y="654"/>
+      <point x="491" y="675"/>
+      <point x="491" y="702" type="curve" smooth="yes"/>
+      <point x="491" y="728"/>
+      <point x="470" y="749"/>
+      <point x="443" y="749" type="curve" smooth="yes"/>
+      <point x="417" y="749"/>
+      <point x="396" y="728"/>
+      <point x="396" y="702" type="curve" smooth="yes"/>
+      <point x="396" y="675"/>
+      <point x="417" y="654"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=dieresis</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=dieresis</string>
+    </dict>
+  </lib>
+</glyph>

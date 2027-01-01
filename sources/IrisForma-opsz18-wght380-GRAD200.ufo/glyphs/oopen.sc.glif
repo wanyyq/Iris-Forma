@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oopen.sc" format="2">
+  <advance width="601"/>
+  <anchor x="259" y="580" name="bottom"/>
+  <anchor x="172" y="580" name="ogonek"/>
+  <anchor x="260" y="0" name="top"/>
+  <outline>
+    <contour>
+      <point x="260" y="596" type="curve" smooth="yes"/>
+      <point x="165" y="596"/>
+      <point x="85" y="555"/>
+      <point x="26" y="485" type="curve"/>
+      <point x="97" y="413" type="line"/>
+      <point x="145" y="468"/>
+      <point x="188" y="487"/>
+      <point x="266" y="487" type="curve" smooth="yes"/>
+      <point x="384" y="487"/>
+      <point x="454" y="414"/>
+      <point x="454" y="290" type="curve" smooth="yes"/>
+      <point x="454" y="154"/>
+      <point x="377" y="93"/>
+      <point x="265" y="93" type="curve" smooth="yes"/>
+      <point x="196" y="93"/>
+      <point x="146" y="121"/>
+      <point x="120" y="158" type="curve"/>
+      <point x="41" y="85" type="line"/>
+      <point x="83" y="33"/>
+      <point x="171" y="-16"/>
+      <point x="260" y="-16" type="curve" smooth="yes"/>
+      <point x="439" y="-16"/>
+      <point x="568" y="113"/>
+      <point x="568" y="290" type="curve" smooth="yes"/>
+      <point x="568" y="469"/>
+      <point x="441" y="596"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>c.sc</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>c.sc</string>
+    </dict>
+  </lib>
+</glyph>

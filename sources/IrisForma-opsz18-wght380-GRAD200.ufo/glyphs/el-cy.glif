@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="el-cy" format="2">
+  <advance width="569"/>
+  <unicode hex="043B"/>
+  <anchor x="275" y="0" name="bottom"/>
+  <anchor x="422" y="0" name="bottomright"/>
+  <anchor x="320" y="510" name="top"/>
+  <outline>
+    <contour>
+      <point x="68" y="-8" type="curve" smooth="yes"/>
+      <point x="174" y="-8"/>
+      <point x="236" y="76"/>
+      <point x="236" y="218" type="curve" smooth="yes"/>
+      <point x="236" y="403" type="line"/>
+      <point x="399" y="403" type="line"/>
+      <point x="399" y="0" type="line"/>
+      <point x="517" y="0" type="line"/>
+      <point x="517" y="510" type="line"/>
+      <point x="126" y="510" type="line"/>
+      <point x="126" y="259" type="line" smooth="yes"/>
+      <point x="126" y="159"/>
+      <point x="102" y="100"/>
+      <point x="62" y="100" type="curve" smooth="yes"/>
+      <point x="50" y="100"/>
+      <point x="39" y="103"/>
+      <point x="32" y="107" type="curve"/>
+      <point x="32" y="-4" type="line"/>
+      <point x="42" y="-7"/>
+      <point x="55" y="-8"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>en-cy</string>
+    </dict>
+  </lib>
+</glyph>

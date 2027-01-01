@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rho" format="2">
+  <advance width="596"/>
+  <unicode hex="03C1"/>
+  <anchor x="309" y="510" name="top"/>
+  <outline>
+    <contour>
+      <point x="68" y="-216" type="line"/>
+      <point x="136" y="-216" type="line"/>
+      <point x="136" y="6" type="line"/>
+      <point x="133" y="75" type="line"/>
+      <point x="136" y="75" type="line"/>
+      <point x="169" y="18"/>
+      <point x="235" y="-16"/>
+      <point x="315" y="-16" type="curve" smooth="yes"/>
+      <point x="448" y="-16"/>
+      <point x="555" y="94"/>
+      <point x="555" y="254" type="curve" smooth="yes"/>
+      <point x="555" y="395"/>
+      <point x="468" y="526"/>
+      <point x="307" y="526" type="curve" smooth="yes"/>
+      <point x="168" y="526"/>
+      <point x="68" y="424"/>
+      <point x="68" y="278" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="309" y="44" type="curve" smooth="yes"/>
+      <point x="205" y="44"/>
+      <point x="136" y="123"/>
+      <point x="136" y="250" type="curve" smooth="yes"/>
+      <point x="136" y="387"/>
+      <point x="197" y="463"/>
+      <point x="309" y="463" type="curve" smooth="yes"/>
+      <point x="419" y="463"/>
+      <point x="487" y="384"/>
+      <point x="487" y="254" type="curve" smooth="yes"/>
+      <point x="487" y="124"/>
+      <point x="414" y="44"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=p</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=p</string>
+    </dict>
+  </lib>
+</glyph>

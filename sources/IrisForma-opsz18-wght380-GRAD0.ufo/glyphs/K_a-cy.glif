@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ka-cy" format="2">
+  <advance width="616"/>
+  <unicode hex="041A"/>
+  <anchor x="312" y="0" name="bottom"/>
+  <anchor x="593" y="0" name="bottomright"/>
+  <anchor x="306" y="358" name="center"/>
+  <anchor x="306" y="716" name="top"/>
+  <outline>
+    <contour>
+      <point x="79" y="0" type="line"/>
+      <point x="164" y="0" type="line"/>
+      <point x="164" y="337" type="line"/>
+      <point x="168" y="337" type="line"/>
+      <point x="490" y="0" type="line"/>
+      <point x="607" y="0" type="line"/>
+      <point x="607" y="4" type="line"/>
+      <point x="267" y="350" type="line"/>
+      <point x="593" y="712" type="line"/>
+      <point x="593" y="716" type="line"/>
+      <point x="482" y="716" type="line"/>
+      <point x="168" y="359" type="line"/>
+      <point x="164" y="359" type="line"/>
+      <point x="164" y="716" type="line"/>
+      <point x="79" y="716" type="line"/>
+    </contour>
+  </outline>
+</glyph>

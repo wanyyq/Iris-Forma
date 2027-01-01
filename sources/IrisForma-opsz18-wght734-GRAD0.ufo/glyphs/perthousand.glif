@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="perthousand" format="2">
+  <advance width="1114"/>
+  <unicode hex="2030"/>
+  <outline>
+    <component base="zeropercent"/>
+    <component base="zeropercent" xOffset="424" yOffset="-406"/>
+    <component base="percentbar" xOffset="16"/>
+    <component base="zeropercent" xOffset="680" yOffset="-406"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>percent</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>percent</string>
+    </dict>
+  </lib>
+</glyph>

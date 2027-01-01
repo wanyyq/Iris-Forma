@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hastroke-cy" format="2">
+  <advance width="522"/>
+  <unicode hex="04FF"/>
+  <outline>
+    <contour>
+      <point x="6" y="0" type="line"/>
+      <point x="161" y="0" type="line"/>
+      <point x="294" y="206" type="line"/>
+      <point x="294" y="220" type="line"/>
+      <point x="516" y="510" type="line"/>
+      <point x="356" y="510" type="line"/>
+      <point x="229" y="307" type="line"/>
+      <point x="229" y="305" type="line"/>
+    </contour>
+    <contour>
+      <point x="7" y="510" type="line"/>
+      <point x="227" y="217" type="line"/>
+      <point x="227" y="204" type="line"/>
+      <point x="361" y="0" type="line"/>
+      <point x="516" y="0" type="line"/>
+      <point x="293" y="302" type="line"/>
+      <point x="293" y="313" type="line"/>
+      <point x="162" y="510" type="line"/>
+    </contour>
+    <contour>
+      <point x="74" y="217" type="line"/>
+      <point x="446" y="217" type="line"/>
+      <point x="446" y="301" type="line"/>
+      <point x="74" y="301" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ten-roman" format="2">
+  <advance width="708"/>
+  <unicode hex="2169"/>
+  <outline>
+    <contour>
+      <point x="26" y="61" type="line"/>
+      <point x="26" y="0" type="line"/>
+      <point x="682" y="0" type="line"/>
+      <point x="682" y="61" type="line"/>
+    </contour>
+    <contour>
+      <point x="26" y="655" type="line"/>
+      <point x="682" y="655" type="line"/>
+      <point x="682" y="716" type="line"/>
+      <point x="26" y="716" type="line"/>
+    </contour>
+    <contour>
+      <point x="526" y="43" type="line"/>
+      <point x="597" y="43" type="line"/>
+      <point x="370" y="389" type="line"/>
+      <point x="372" y="386" type="line"/>
+      <point x="188" y="678" type="line"/>
+      <point x="115" y="678" type="line"/>
+      <point x="342" y="327" type="line"/>
+      <point x="345" y="328" type="line"/>
+    </contour>
+    <contour>
+      <point x="111" y="41" type="line"/>
+      <point x="178" y="41" type="line"/>
+      <point x="371" y="339" type="line"/>
+      <point x="379" y="345" type="line"/>
+      <point x="596" y="677" type="line"/>
+      <point x="529" y="677" type="line"/>
+      <point x="343" y="386" type="line"/>
+      <point x="342" y="387" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>One-roman</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>One-roman</string>
+    </dict>
+  </lib>
+</glyph>

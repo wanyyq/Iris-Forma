@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omegapsiliperispomeniprosgegrammeni.ad" format="2">
+  <advance width="1303"/>
+  <outline>
+    <component base="Omega" xOffset="263"/>
+    <component base="psiliperispomeni.case" xOffset="-77"/>
+    <component base="prosgegrammeni" xOffset="1001"/>
+  </outline>
+</glyph>

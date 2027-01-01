@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ka-cy.loclBGR" format="2">
+  <advance width="507"/>
+  <outline>
+    <contour>
+      <point x="26" y="0" type="line"/>
+      <point x="111" y="0" type="line"/>
+      <point x="157" y="265" type="line"/>
+      <point x="161" y="265" type="line"/>
+      <point x="359" y="0" type="line"/>
+      <point x="455" y="0" type="line"/>
+      <point x="455" y="4" type="line"/>
+      <point x="255" y="271" type="line"/>
+      <point x="531" y="522" type="line"/>
+      <point x="531" y="526" type="line"/>
+      <point x="423" y="526" type="line"/>
+      <point x="165" y="287" type="line"/>
+      <point x="161" y="287" type="line"/>
+      <point x="247" y="776" type="line"/>
+      <point x="162" y="776" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>h</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>ka-cy</string>
+    </dict>
+  </lib>
+</glyph>

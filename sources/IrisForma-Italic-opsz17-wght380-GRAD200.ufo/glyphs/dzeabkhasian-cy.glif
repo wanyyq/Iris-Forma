@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dzeabkhasian-cy" format="2">
+  <advance width="484"/>
+  <unicode hex="04E1"/>
+  <outline>
+    <contour>
+      <point x="186" y="-231" type="curve" smooth="yes"/>
+      <point x="349" y="-231"/>
+      <point x="446" y="-139"/>
+      <point x="446" y="16" type="curve" smooth="yes"/>
+      <point x="446" y="135"/>
+      <point x="375" y="213"/>
+      <point x="255" y="226" type="curve"/>
+      <point x="482" y="445" type="line"/>
+      <point x="498" y="526" type="line"/>
+      <point x="104" y="526" type="line"/>
+      <point x="85" y="419" type="line"/>
+      <point x="320" y="419" type="line"/>
+      <point x="147" y="249" type="line"/>
+      <point x="125" y="139" type="line"/>
+      <point x="197" y="139" type="line" smooth="yes"/>
+      <point x="277" y="139"/>
+      <point x="331" y="94"/>
+      <point x="331" y="9" type="curve" smooth="yes"/>
+      <point x="331" y="-76"/>
+      <point x="274" y="-124"/>
+      <point x="188" y="-124" type="curve" smooth="yes"/>
+      <point x="111" y="-124"/>
+      <point x="65" y="-93"/>
+      <point x="46" y="-28" type="curve"/>
+      <point x="-60" y="-57" type="line"/>
+      <point x="-38" y="-166"/>
+      <point x="55" y="-231"/>
+    </contour>
+  </outline>
+</glyph>

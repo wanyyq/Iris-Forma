@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yat-cy" format="2">
+  <advance width="503"/>
+  <unicode hex="0463"/>
+  <outline>
+    <contour>
+      <point x="71" y="0" type="line"/>
+      <point x="311" y="0" type="line" smooth="yes"/>
+      <point x="417" y="0"/>
+      <point x="483" y="66"/>
+      <point x="483" y="170" type="curve" smooth="yes"/>
+      <point x="483" y="275"/>
+      <point x="417" y="351"/>
+      <point x="311" y="351" type="curve" smooth="yes"/>
+      <point x="135" y="351" type="line"/>
+      <point x="135" y="244" type="line"/>
+      <point x="278" y="244" type="line" smooth="yes"/>
+      <point x="333" y="244"/>
+      <point x="369" y="232"/>
+      <point x="369" y="175" type="curve" smooth="yes"/>
+      <point x="369" y="119"/>
+      <point x="333" y="107"/>
+      <point x="278" y="107" type="curve" smooth="yes"/>
+      <point x="185" y="107" type="line"/>
+      <point x="185" y="776" type="line"/>
+      <point x="71" y="776" type="line"/>
+    </contour>
+    <contour>
+      <point x="-4" y="595" type="line"/>
+      <point x="-4" y="498" type="line"/>
+      <point x="298" y="498" type="line"/>
+      <point x="298" y="595" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>hbar</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>softsign-cy</string>
+    </dict>
+  </lib>
+</glyph>

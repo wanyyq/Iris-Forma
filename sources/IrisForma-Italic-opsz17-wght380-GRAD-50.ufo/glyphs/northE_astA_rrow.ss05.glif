@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="northEastArrow.ss05" format="2">
+  <advance width="641"/>
+  <outline>
+    <contour>
+      <point x="94" y="102" type="line"/>
+      <point x="506" y="513" type="line"/>
+      <point x="512" y="513" type="line"/>
+      <point x="512" y="271" type="line"/>
+      <point x="566" y="271" type="line"/>
+      <point x="566" y="615" type="line"/>
+      <point x="224" y="615" type="line"/>
+      <point x="224" y="561" type="line"/>
+      <point x="471" y="561" type="line"/>
+      <point x="471" y="557" type="line"/>
+      <point x="56" y="141" type="line"/>
+    </contour>
+  </outline>
+</glyph>

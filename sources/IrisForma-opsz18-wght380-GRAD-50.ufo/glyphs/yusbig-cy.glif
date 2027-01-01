@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yusbig-cy" format="2">
+  <advance width="603"/>
+  <unicode hex="046B"/>
+  <guideline x="758" y="-189" angle="180" identifier="CV6IfptyYy"/>
+  <guideline x="307" identifier="ZZFPtlSI2U"/>
+  <outline>
+    <contour>
+      <point x="8" y="0" type="line"/>
+      <point x="79" y="0" type="line"/>
+      <point x="117" y="130" type="line" smooth="yes"/>
+      <point x="138" y="202"/>
+      <point x="164" y="218"/>
+      <point x="223" y="218" type="curve" smooth="yes"/>
+      <point x="268" y="218" type="line"/>
+      <point x="268" y="0" type="line"/>
+      <point x="333" y="0" type="line"/>
+      <point x="333" y="218" type="line"/>
+      <point x="378" y="218" type="line" smooth="yes"/>
+      <point x="437" y="218"/>
+      <point x="463" y="202"/>
+      <point x="484" y="130" type="curve" smooth="yes"/>
+      <point x="522" y="0" type="line"/>
+      <point x="588" y="0" type="line"/>
+      <point x="588" y="4" type="line"/>
+      <point x="537" y="164" type="line" smooth="yes"/>
+      <point x="510" y="249"/>
+      <point x="462" y="275"/>
+      <point x="390" y="275" type="curve" smooth="yes"/>
+      <point x="368" y="275" type="line"/>
+      <point x="541" y="443" type="line"/>
+      <point x="541" y="510" type="line"/>
+      <point x="61" y="510" type="line"/>
+      <point x="61" y="443" type="line"/>
+      <point x="232" y="275" type="line"/>
+      <point x="211" y="275" type="line" smooth="yes"/>
+      <point x="144" y="275"/>
+      <point x="91" y="249"/>
+      <point x="64" y="164" type="curve" smooth="yes"/>
+      <point x="13" y="4" type="line"/>
+    </contour>
+    <contour>
+      <point x="299" y="282" type="line"/>
+      <point x="132" y="452" type="line"/>
+      <point x="469" y="452" type="line"/>
+      <point x="303" y="282" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=zhe-cy+10</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=|</string>
+    </dict>
+  </lib>
+</glyph>

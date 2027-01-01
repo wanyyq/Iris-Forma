@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="chi" format="2">
+  <advance width="569"/>
+  <unicode hex="03C7"/>
+  <outline>
+    <contour>
+      <point x="233" y="99" type="line"/>
+      <point x="327" y="-216" type="line"/>
+      <point x="475" y="-216" type="line"/>
+      <point x="323" y="203" type="line"/>
+      <point x="219" y="526" type="line"/>
+      <point x="71" y="526" type="line"/>
+    </contour>
+    <contour>
+      <point x="245" y="209" type="line"/>
+      <point x="224" y="204" type="line"/>
+      <point x="-74" y="-216" type="line"/>
+      <point x="82" y="-216" type="line"/>
+      <point x="278" y="86" type="line"/>
+      <point x="298" y="91" type="line"/>
+      <point x="605" y="526" type="line"/>
+      <point x="450" y="526" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=x</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=x</string>
+    </dict>
+  </lib>
+</glyph>

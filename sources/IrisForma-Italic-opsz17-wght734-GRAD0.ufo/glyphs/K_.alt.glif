@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="K.alt" format="2">
+  <advance width="664"/>
+  <anchor x="295" y="0" name="bottom"/>
+  <anchor x="421" y="716" name="top"/>
+  <outline>
+    <component base="Ka-cy"/>
+  </outline>
+</glyph>

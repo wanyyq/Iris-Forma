@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ustraightstroke-cy.sc" format="2">
+  <advance width="513"/>
+  <anchor x="313" y="580" name="top"/>
+  <outline>
+    <contour>
+      <point x="181" y="0" type="line"/>
+      <point x="246" y="0" type="line"/>
+      <point x="290" y="256" type="line"/>
+      <point x="297" y="265" type="line"/>
+      <point x="551" y="580" type="line"/>
+      <point x="477" y="580" type="line"/>
+      <point x="269" y="317" type="line"/>
+      <point x="263" y="317" type="line"/>
+      <point x="142" y="580" type="line"/>
+      <point x="75" y="580" type="line"/>
+      <point x="217" y="284" type="line"/>
+      <point x="228" y="262" type="line"/>
+    </contour>
+    <contour>
+      <point x="61" y="231" type="line"/>
+      <point x="444" y="231" type="line"/>
+      <point x="454" y="288" type="line"/>
+      <point x="71" y="288" type="line"/>
+    </contour>
+  </outline>
+</glyph>

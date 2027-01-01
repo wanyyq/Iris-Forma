@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ereversed-cy.sc" format="2">
+  <advance width="611"/>
+  <anchor x="297" y="580" name="top"/>
+  <outline>
+    <contour>
+      <point x="577" y="291" type="curve" smooth="yes"/>
+      <point x="577" y="479"/>
+      <point x="470" y="596"/>
+      <point x="299" y="596" type="curve" smooth="yes"/>
+      <point x="161" y="596"/>
+      <point x="58" y="523"/>
+      <point x="29" y="407" type="curve"/>
+      <point x="141" y="393" type="line"/>
+      <point x="161" y="456"/>
+      <point x="221" y="494"/>
+      <point x="297" y="494" type="curve" smooth="yes"/>
+      <point x="400" y="494"/>
+      <point x="466" y="415"/>
+      <point x="466" y="289" type="curve" smooth="yes"/>
+      <point x="466" y="164"/>
+      <point x="400" y="86"/>
+      <point x="293" y="86" type="curve" smooth="yes"/>
+      <point x="213" y="86"/>
+      <point x="151" y="129"/>
+      <point x="132" y="197" type="curve"/>
+      <point x="24" y="177" type="line"/>
+      <point x="53" y="58"/>
+      <point x="157" y="-16"/>
+      <point x="293" y="-16" type="curve" smooth="yes"/>
+      <point x="468" y="-16"/>
+      <point x="577" y="102"/>
+    </contour>
+    <contour>
+      <point x="207" y="236" type="line"/>
+      <point x="522" y="236" type="line"/>
+      <point x="522" y="344" type="line"/>
+      <point x="207" y="344" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=|c.sc</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>o-cy.sc</string>
+    </dict>
+  </lib>
+</glyph>

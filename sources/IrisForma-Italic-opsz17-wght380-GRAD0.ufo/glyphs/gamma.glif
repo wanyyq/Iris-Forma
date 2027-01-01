@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gamma" format="2">
+  <advance width="488"/>
+  <unicode hex="03B3"/>
+  <outline>
+    <contour>
+      <point x="115" y="-216" type="line"/>
+      <point x="201" y="-216" type="line"/>
+      <point x="238" y="-2" type="line"/>
+      <point x="525" y="526" type="line"/>
+      <point x="438" y="526" type="line"/>
+      <point x="215" y="98" type="line"/>
+      <point x="212" y="98" type="line"/>
+      <point x="141" y="526" type="line"/>
+      <point x="55" y="526" type="line"/>
+      <point x="152" y="-2" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=v</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=v</string>
+    </dict>
+  </lib>
+</glyph>

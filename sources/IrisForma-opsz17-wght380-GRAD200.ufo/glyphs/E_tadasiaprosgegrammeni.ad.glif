@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Etadasiaprosgegrammeni.ad" format="2">
+  <advance width="1131"/>
+  <outline>
+    <component base="Eta" xOffset="134"/>
+    <component base="dasia.case" xOffset="-81"/>
+    <component base="prosgegrammeni" xOffset="828"/>
+  </outline>
+</glyph>

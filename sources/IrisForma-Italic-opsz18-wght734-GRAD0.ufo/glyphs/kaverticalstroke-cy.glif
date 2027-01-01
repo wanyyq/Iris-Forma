@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kaverticalstroke-cy" format="2">
+  <advance width="633"/>
+  <unicode hex="049D"/>
+  <guideline x="411" y="268" angle="0"/>
+  <guideline x="379" y="443" angle="90"/>
+  <guideline x="347" y="443" angle="90"/>
+  <outline>
+    <contour>
+      <point x="19" y="0" type="line"/>
+      <point x="150" y="0" type="line"/>
+      <point x="240" y="510" type="line"/>
+      <point x="109" y="510" type="line"/>
+    </contour>
+    <contour>
+      <point x="136" y="205" type="line"/>
+      <point x="381" y="205" type="line"/>
+      <point x="381" y="312" type="line"/>
+      <point x="155" y="312" type="line"/>
+    </contour>
+    <contour>
+      <point x="218" y="100" type="line"/>
+      <point x="299" y="100" type="line"/>
+      <point x="357" y="431" type="line"/>
+      <point x="276" y="431" type="line"/>
+    </contour>
+    <contour>
+      <point x="343" y="205" type="line"/>
+      <point x="440" y="0" type="line"/>
+      <point x="585" y="0" type="line"/>
+      <point x="586" y="8" type="line"/>
+      <point x="447" y="268" type="line"/>
+      <point x="663" y="502" type="line"/>
+      <point x="664" y="510" type="line"/>
+      <point x="515" y="510" type="line"/>
+      <point x="345" y="312" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>en-cy</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>ka-cy</string>
+    </dict>
+  </lib>
+</glyph>

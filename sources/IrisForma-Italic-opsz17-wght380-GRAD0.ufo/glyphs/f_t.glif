@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="f_t" format="2">
+  <advance width="675"/>
+  <anchor x="281" y="0" name="caret_1"/>
+  <outline>
+    <component base="f-bar_one"/>
+    <component base="flig3"/>
+    <component base="f-bar_three" xOffset="-2"/>
+    <component base="tlig" xOffset="314"/>
+    <component base="t-bar_two" xOffset="317"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>f</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>t</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="multiplicationX" format="2">
+  <advance width="728"/>
+  <unicode hex="2715"/>
+  <outline>
+    <contour>
+      <point x="-4" y="54" type="line"/>
+      <point x="66" y="-16" type="line"/>
+      <point x="728" y="662" type="line"/>
+      <point x="658" y="732" type="line"/>
+    </contour>
+    <contour>
+      <point x="658" y="-16" type="line"/>
+      <point x="728" y="54" type="line"/>
+      <point x="66" y="732" type="line"/>
+      <point x="-4" y="662" type="line"/>
+    </contour>
+  </outline>
+</glyph>

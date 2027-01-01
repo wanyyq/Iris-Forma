@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="two.ss03" format="2">
+  <advance width="533"/>
+  <outline>
+    <contour>
+      <point x="53" y="0" type="line"/>
+      <point x="473" y="0" type="line"/>
+      <point x="473" y="41" type="line"/>
+      <point x="106" y="41" type="line"/>
+      <point x="106" y="41" type="line"/>
+      <point x="106" y="41"/>
+      <point x="265" y="212"/>
+      <point x="330" y="278" type="curve" smooth="yes"/>
+      <point x="405" y="354"/>
+      <point x="463" y="432"/>
+      <point x="463" y="532" type="curve" smooth="yes"/>
+      <point x="463" y="648"/>
+      <point x="388" y="732"/>
+      <point x="264" y="732" type="curve" smooth="yes"/>
+      <point x="153" y="732"/>
+      <point x="74" y="652"/>
+      <point x="60" y="541" type="curve"/>
+      <point x="104" y="541" type="line"/>
+      <point x="122" y="631"/>
+      <point x="172" y="691"/>
+      <point x="262" y="691" type="curve" smooth="yes"/>
+      <point x="360" y="691"/>
+      <point x="419" y="619"/>
+      <point x="419" y="530" type="curve" smooth="yes"/>
+      <point x="419" y="445"/>
+      <point x="386" y="396"/>
+      <point x="298" y="303" type="curve" smooth="yes"/>
+      <point x="226" y="226"/>
+      <point x="53" y="45"/>
+      <point x="53" y="45" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="numbersign.cap" format="2">
+  <advance width="679"/>
+  <outline>
+    <contour>
+      <point x="109" y="0" type="line"/>
+      <point x="214" y="0" type="line"/>
+      <point x="321" y="716" type="line"/>
+      <point x="216" y="716" type="line"/>
+    </contour>
+    <contour>
+      <point x="79" y="531" type="line"/>
+      <point x="63" y="431" type="line"/>
+      <point x="631" y="431" type="line"/>
+      <point x="647" y="531" type="line"/>
+    </contour>
+    <contour>
+      <point x="359" y="0" type="line"/>
+      <point x="464" y="0" type="line"/>
+      <point x="571" y="716" type="line"/>
+      <point x="466" y="716" type="line"/>
+    </contour>
+    <contour>
+      <point x="48" y="275" type="line"/>
+      <point x="31" y="175" type="line"/>
+      <point x="600" y="175" type="line"/>
+      <point x="616" y="275" type="line"/>
+    </contour>
+  </outline>
+</glyph>

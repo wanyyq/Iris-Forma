@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="E" format="2">
+  <advance width="576"/>
+  <unicode hex="0045"/>
+  <anchor x="306" y="0" name="bottom"/>
+  <anchor x="523" y="0" name="ogonek"/>
+  <anchor x="306" y="716" name="top"/>
+  <outline>
+    <contour>
+      <point x="83" y="0" type="line"/>
+      <point x="523" y="0" type="line"/>
+      <point x="523" y="81" type="line"/>
+      <point x="168" y="81" type="line"/>
+      <point x="168" y="635" type="line"/>
+      <point x="523" y="635" type="line"/>
+      <point x="523" y="716" type="line"/>
+      <point x="83" y="716" type="line"/>
+    </contour>
+    <contour>
+      <point x="128" y="329" type="line"/>
+      <point x="492" y="329" type="line"/>
+      <point x="492" y="410" type="line"/>
+      <point x="128" y="410" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>H</string>
+    </dict>
+  </lib>
+</glyph>

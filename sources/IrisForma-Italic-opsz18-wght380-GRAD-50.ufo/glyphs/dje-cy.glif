@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dje-cy" format="2">
+  <advance width="559"/>
+  <unicode hex="0452"/>
+  <guideline x="404" y="120" angle="79.7458"/>
+  <guideline x="468" y="115" angle="79.6696"/>
+  <outline>
+    <contour>
+      <point x="28" y="0" type="line"/>
+      <point x="93" y="0" type="line"/>
+      <point x="142" y="277" type="line" smooth="yes"/>
+      <point x="162" y="388"/>
+      <point x="246" y="461"/>
+      <point x="344" y="461" type="curve" smooth="yes"/>
+      <point x="427" y="461"/>
+      <point x="455" y="409"/>
+      <point x="439" y="319" type="curve" smooth="yes"/>
+      <point x="367" y="-79" type="line" smooth="yes"/>
+      <point x="356" y="-137"/>
+      <point x="331" y="-163"/>
+      <point x="287" y="-163" type="curve" smooth="yes"/>
+      <point x="274" y="-163"/>
+      <point x="256" y="-160"/>
+      <point x="245" y="-155" type="curve"/>
+      <point x="231" y="-219" type="line"/>
+      <point x="244" y="-223"/>
+      <point x="264" y="-227"/>
+      <point x="281" y="-227" type="curve" smooth="yes"/>
+      <point x="362" y="-227"/>
+      <point x="411" y="-194"/>
+      <point x="431" y="-83" type="curve" smooth="yes"/>
+      <point x="503" y="312" type="line" smooth="yes"/>
+      <point x="527" y="445"/>
+      <point x="474" y="526"/>
+      <point x="356" y="526" type="curve" smooth="yes"/>
+      <point x="274" y="526"/>
+      <point x="204" y="487"/>
+      <point x="169" y="435" type="curve"/>
+      <point x="165" y="435" type="line"/>
+      <point x="181" y="505" type="line"/>
+      <point x="219" y="716" type="line"/>
+      <point x="154" y="716" type="line"/>
+    </contour>
+    <contour>
+      <point x="56" y="590" type="line"/>
+      <point x="359" y="590" type="line"/>
+      <point x="368" y="645" type="line"/>
+      <point x="65" y="645" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>hbar</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>n</string>
+    </dict>
+  </lib>
+</glyph>

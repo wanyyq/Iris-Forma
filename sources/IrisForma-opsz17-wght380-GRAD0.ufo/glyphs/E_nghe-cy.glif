@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Enghe-cy" format="2">
+  <advance width="896"/>
+  <unicode hex="04A4"/>
+  <outline>
+    <contour>
+      <point x="510" y="0" type="line"/>
+      <point x="595" y="0" type="line"/>
+      <point x="595" y="635" type="line"/>
+      <point x="872" y="635" type="line"/>
+      <point x="872" y="716" type="line"/>
+      <point x="510" y="716" type="line"/>
+    </contour>
+    <contour>
+      <point x="83" y="0" type="line"/>
+      <point x="168" y="0" type="line"/>
+      <point x="168" y="716" type="line"/>
+      <point x="83" y="716" type="line"/>
+    </contour>
+    <contour>
+      <point x="128" y="326" type="line"/>
+      <point x="550" y="326" type="line"/>
+      <point x="550" y="407" type="line"/>
+      <point x="128" y="407" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>H</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>Ge-cy</string>
+    </dict>
+  </lib>
+</glyph>

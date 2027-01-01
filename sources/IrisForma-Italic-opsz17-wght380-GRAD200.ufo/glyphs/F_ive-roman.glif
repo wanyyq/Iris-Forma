@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Five-roman" format="2">
+  <advance width="768"/>
+  <unicode hex="2164"/>
+  <outline>
+    <contour>
+      <point x="-20" y="0" type="line"/>
+      <point x="696" y="0" type="line"/>
+      <point x="714" y="111" type="line"/>
+      <point x="-2" y="111" type="line"/>
+    </contour>
+    <contour>
+      <point x="277" y="33" type="line"/>
+      <point x="411" y="33" type="line"/>
+      <point x="722" y="678" type="line"/>
+      <point x="591" y="678" type="line"/>
+      <point x="372" y="207" type="line"/>
+      <point x="370" y="198" type="line"/>
+      <point x="368" y="198" type="line"/>
+      <point x="369" y="207" type="line"/>
+      <point x="313" y="676" type="line"/>
+      <point x="196" y="676" type="line"/>
+    </contour>
+    <contour>
+      <point x="88" y="605" type="line"/>
+      <point x="804" y="605" type="line"/>
+      <point x="822" y="716" type="line"/>
+      <point x="106" y="716" type="line"/>
+    </contour>
+  </outline>
+</glyph>

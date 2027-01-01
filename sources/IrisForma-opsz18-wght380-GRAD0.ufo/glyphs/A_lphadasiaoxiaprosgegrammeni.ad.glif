@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Alphadasiaoxiaprosgegrammeni.ad" format="2">
+  <advance width="1140"/>
+  <outline>
+    <component base="Alpha" xOffset="172"/>
+    <component base="dasiaoxia.case" xOffset="-40"/>
+    <component base="prosgegrammeni" xOffset="843"/>
+  </outline>
+</glyph>

@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexcomb_hookabovecomb.cap" format="2">
+  <anchor x="227.447" y="710" name="_top"/>
+  <anchor x="296.391" y="1101" name="top"/>
+  <outline>
+    <contour>
+      <point x="109" y="813" type="line"/>
+      <point x="175" y="813" type="line"/>
+      <point x="262" y="913" type="line"/>
+      <point x="267" y="913" type="line"/>
+      <point x="330" y="813" type="line"/>
+      <point x="385" y="813" type="line"/>
+      <point x="385" y="818" type="line"/>
+      <point x="299" y="960" type="line"/>
+      <point x="243" y="960" type="line"/>
+      <point x="108" y="818" type="line"/>
+    </contour>
+    <contour>
+      <point x="398" y="917" type="line"/>
+      <point x="446" y="940"/>
+      <point x="483" y="975"/>
+      <point x="483" y="1026" type="curve" smooth="yes"/>
+      <point x="483" y="1074"/>
+      <point x="453" y="1101"/>
+      <point x="402" y="1101" type="curve" smooth="yes"/>
+      <point x="387" y="1101"/>
+      <point x="366" y="1098"/>
+      <point x="353" y="1094" type="curve"/>
+      <point x="345" y="1046" type="line"/>
+      <point x="355" y="1050"/>
+      <point x="367" y="1053"/>
+      <point x="380" y="1053" type="curve" smooth="yes"/>
+      <point x="404" y="1053"/>
+      <point x="429" y="1038"/>
+      <point x="429" y="1013" type="curve" smooth="yes"/>
+      <point x="429" y="989"/>
+      <point x="410" y="966"/>
+      <point x="379" y="944" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=0</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=0</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>350</integer>
+    </dict>
+  </lib>
+</glyph>

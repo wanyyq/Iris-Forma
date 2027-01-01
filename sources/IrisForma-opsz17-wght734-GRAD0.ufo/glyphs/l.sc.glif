@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="l.sc" format="2">
+  <advance width="505"/>
+  <anchor x="272" y="0" name="bottom"/>
+  <anchor x="117" y="290" name="center"/>
+  <anchor x="136" y="580" name="top"/>
+  <anchor x="389" y="330" name="topright"/>
+  <outline>
+    <contour>
+      <point x="71" y="0" type="line"/>
+      <point x="480" y="0" type="line"/>
+      <point x="480" y="122" type="line"/>
+      <point x="202" y="122" type="line"/>
+      <point x="202" y="580" type="line"/>
+      <point x="71" y="580" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>h.sc</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sigmafinal.sc" format="2">
+  <advance width="518"/>
+  <outline>
+    <contour>
+      <point x="-4" y="0" type="line"/>
+      <point x="428" y="0" type="line"/>
+      <point x="442" y="78" type="line"/>
+      <point x="128" y="78" type="line"/>
+      <point x="316" y="292" type="line"/>
+      <point x="319" y="302" type="line"/>
+      <point x="209" y="502" type="line"/>
+      <point x="502" y="502" type="line"/>
+      <point x="516" y="580" type="line"/>
+      <point x="120" y="580" type="line"/>
+      <point x="109" y="516" type="line"/>
+      <point x="224" y="298" type="line"/>
+      <point x="4" y="44" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=z.sc</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=z.sc</string>
+    </dict>
+  </lib>
+</glyph>

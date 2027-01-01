@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ohorn" format="2">
+  <advance width="838"/>
+  <unicode hex="01A0"/>
+  <anchor x="419" y="0" name="bottom"/>
+  <anchor x="419" y="358" name="center"/>
+  <anchor x="491" y="0" name="ogonek"/>
+  <anchor x="419" y="716" name="top"/>
+  <anchor x="19" y="716" name="topleft"/>
+  <anchor x="530" y="716" name="topright"/>
+  <outline>
+    <component base="O"/>
+    <component base="O-horn" xOffset="-1"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
+      <string>O</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Xi" format="2">
+  <advance width="596"/>
+  <unicode hex="039E"/>
+  <outline>
+    <contour>
+      <point x="123" y="655" type="line"/>
+      <point x="613" y="655" type="line"/>
+      <point x="623" y="716" type="line"/>
+      <point x="133" y="716" type="line"/>
+    </contour>
+    <contour>
+      <point x="7" y="0" type="line"/>
+      <point x="497" y="0" type="line"/>
+      <point x="507" y="61" type="line"/>
+      <point x="17" y="61" type="line"/>
+    </contour>
+    <contour>
+      <point x="107" y="328" type="line"/>
+      <point x="513" y="328" type="line"/>
+      <point x="523" y="388" type="line"/>
+      <point x="117" y="388" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=|E</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=E</string>
+    </dict>
+  </lib>
+</glyph>

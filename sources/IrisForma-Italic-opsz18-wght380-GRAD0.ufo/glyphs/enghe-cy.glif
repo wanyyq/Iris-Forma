@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="enghe-cy" format="2">
+  <advance width="715"/>
+  <unicode hex="04A5"/>
+  <outline>
+    <contour>
+      <point x="18" y="0" type="line"/>
+      <point x="103" y="0" type="line"/>
+      <point x="193" y="510" type="line"/>
+      <point x="108" y="510" type="line"/>
+    </contour>
+    <contour>
+      <point x="102" y="219" type="line"/>
+      <point x="422" y="219" type="line"/>
+      <point x="435" y="296" type="line"/>
+      <point x="115" y="296" type="line"/>
+    </contour>
+    <contour>
+      <point x="353" y="0" type="line"/>
+      <point x="438" y="0" type="line"/>
+      <point x="514" y="433" type="line"/>
+      <point x="719" y="433" type="line"/>
+      <point x="733" y="510" type="line"/>
+      <point x="443" y="510" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>en-cy</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>ge-cy</string>
+    </dict>
+  </lib>
+</glyph>

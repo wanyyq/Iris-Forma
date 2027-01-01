@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yeru-cy.sc" format="2">
+  <advance width="711"/>
+  <anchor x="411" y="580" name="top"/>
+  <outline>
+    <contour>
+      <point x="213" y="580" type="line"/>
+      <point x="128" y="580" type="line"/>
+      <point x="26" y="0" type="line"/>
+      <point x="220" y="0" type="line"/>
+      <point x="370" y="0"/>
+      <point x="463" y="75"/>
+      <point x="463" y="198" type="curve" smooth="yes"/>
+      <point x="463" y="300"/>
+      <point x="387" y="362"/>
+      <point x="267" y="362" type="curve" smooth="yes"/>
+      <point x="135" y="362" type="line"/>
+      <point x="121" y="285" type="line"/>
+      <point x="264" y="285" type="line" smooth="yes"/>
+      <point x="332" y="285"/>
+      <point x="378" y="249"/>
+      <point x="378" y="190" type="curve" smooth="yes"/>
+      <point x="378" y="121"/>
+      <point x="322" y="78"/>
+      <point x="235" y="78" type="curve" smooth="yes"/>
+      <point x="125" y="78" type="line"/>
+    </contour>
+    <contour>
+      <point x="508" y="0" type="line"/>
+      <point x="593" y="0" type="line"/>
+      <point x="695" y="580" type="line"/>
+      <point x="610" y="580" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>en-cy.sc</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>en-cy.sc</string>
+    </dict>
+  </lib>
+</glyph>

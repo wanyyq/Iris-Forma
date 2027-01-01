@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Khook" format="2">
+  <advance width="663"/>
+  <unicode hex="0198"/>
+  <outline>
+    <contour>
+      <point x="37" y="0" type="line"/>
+      <point x="122" y="0" type="line"/>
+      <point x="168" y="261" type="line"/>
+      <point x="248" y="716" type="line"/>
+      <point x="163" y="716" type="line"/>
+    </contour>
+    <contour>
+      <point x="460" y="0" type="line"/>
+      <point x="555" y="0" type="line"/>
+      <point x="556" y="4" type="line"/>
+      <point x="335" y="448" type="line"/>
+      <point x="270" y="381" type="line"/>
+    </contour>
+    <contour>
+      <point x="106" y="157" type="line"/>
+      <point x="573" y="624" type="line" smooth="yes"/>
+      <point x="594" y="645"/>
+      <point x="605" y="652"/>
+      <point x="619" y="652" type="curve" smooth="yes"/>
+      <point x="635" y="652"/>
+      <point x="642" y="641"/>
+      <point x="642" y="628" type="curve" smooth="yes"/>
+      <point x="642" y="621"/>
+      <point x="640" y="613"/>
+      <point x="636" y="607" type="curve"/>
+      <point x="719" y="607" type="line"/>
+      <point x="724" y="619"/>
+      <point x="729" y="639"/>
+      <point x="729" y="656" type="curve" smooth="yes"/>
+      <point x="729" y="701"/>
+      <point x="692" y="732"/>
+      <point x="636" y="732" type="curve" smooth="yes"/>
+      <point x="593" y="732"/>
+      <point x="550" y="713"/>
+      <point x="515" y="677" type="curve" smooth="yes"/>
+      <point x="128" y="287" type="line"/>
+    </contour>
+  </outline>
+</glyph>
