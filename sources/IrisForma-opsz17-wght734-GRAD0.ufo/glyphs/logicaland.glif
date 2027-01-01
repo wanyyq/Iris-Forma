@@ -4,8 +4,6 @@
   <unicode hex="2227"/>
   <outline>
     <contour>
-      <point x="255.28" y="528.76" type="line"/>
-      <point x="79.6" y="13.24" type="line"/>
       <point x="184" y="13.24" type="line"/>
       <point x="286.24" y="324.28" type="line"/>
       <point x="304.24" y="389.8" type="line"/>
@@ -14,6 +12,8 @@
       <point x="435.28" y="13.24" type="line"/>
       <point x="540.4" y="13.24" type="line"/>
       <point x="358.24" y="528.76" type="line"/>
+      <point x="255.28" y="528.76" type="line"/>
+      <point x="79.6" y="13.24" type="line"/>
     </contour>
   </outline>
 </glyph>

@@ -4,20 +4,20 @@
   <unicode hex="2203"/>
   <outline>
     <contour>
-      <point x="510.16" y="13.24" type="line"/>
-      <point x="419.44" y="528.76" type="line"/>
       <point x="109.84" y="528.76" type="line"/>
       <point x="117.76" y="484.12" type="line"/>
       <point x="380.56" y="484.12" type="line"/>
       <point x="456.16" y="57.88" type="line"/>
       <point x="193.36" y="57.88" type="line"/>
       <point x="200.56" y="13.24" type="line"/>
+      <point x="510.16" y="13.24" type="line"/>
+      <point x="419.44" y="528.76" type="line"/>
     </contour>
     <contour>
-      <point x="443.2" y="257.32" type="line"/>
-      <point x="435.28" y="302.68" type="line"/>
       <point x="171.04" y="302.68" type="line"/>
       <point x="179.68" y="257.32" type="line"/>
+      <point x="443.2" y="257.32" type="line"/>
+      <point x="435.28" y="302.68" type="line"/>
     </contour>
   </outline>
 </glyph>

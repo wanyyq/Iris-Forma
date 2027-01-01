@@ -4,17 +4,11 @@
   <unicode hex="2283"/>
   <outline>
     <contour>
-      <point x="328.12" y="1.72" type="curve"/>
-      <point x="467.08" y="1.72"/>
-      <point x="553.48" y="102.52"/>
-      <point x="553.48" y="271" type="curve"/>
-      <point x="553.48" y="439.48"/>
-      <point x="465.64" y="540.28"/>
-      <point x="328.12" y="540.28" type="line"/>
+      <point x="328.12" y="540.28" type="curve"/>
       <point x="220.84" y="540.28"/>
       <point x="135.88" y="478.36"/>
       <point x="126.52" y="375.4" type="curve"/>
-      <point x="172.6" y="368.92" type="curve"/>
+      <point x="172.6" y="368.92" type="line"/>
       <point x="186.28" y="448.84"/>
       <point x="247.48" y="496.36"/>
       <point x="330.28" y="496.36" type="curve"/>
@@ -23,13 +17,19 @@
       <point x="505.96" y="271.72" type="curve"/>
       <point x="505.96" y="130.6"/>
       <point x="440.44" y="46.36"/>
-      <point x="330.28" y="46.36" type="line"/>
+      <point x="330.28" y="46.36" type="curve"/>
       <point x="243.16" y="46.36"/>
       <point x="185.56" y="95.32"/>
       <point x="171.88" y="175.24" type="curve"/>
-      <point x="127.24" y="169.48" type="curve"/>
+      <point x="127.24" y="169.48" type="line"/>
       <point x="138.76" y="68.68"/>
       <point x="220.84" y="1.72"/>
+      <point x="328.12" y="1.72" type="curve"/>
+      <point x="467.08" y="1.72"/>
+      <point x="553.48" y="102.52"/>
+      <point x="553.48" y="271" type="curve"/>
+      <point x="553.48" y="439.48"/>
+      <point x="465.64" y="540.28"/>
     </contour>
   </outline>
 </glyph>
