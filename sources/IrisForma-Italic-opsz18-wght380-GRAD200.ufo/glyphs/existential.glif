@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="existential" format="2">
+  <advance width="620"/>
+  <unicode hex="2203"/>
+  <outline>
+    <contour>
+      <point x="508.36" y="18.24" type="line"/>
+      <point x="416.92" y="533.76" type="line"/>
+      <point x="111.64" y="533.76" type="line"/>
+      <point x="126.04" y="446.64" type="line"/>
+      <point x="342.04" y="446.64" type="line"/>
+      <point x="403.24" y="102.48" type="line"/>
+      <point x="187.24" y="102.48" type="line"/>
+      <point x="203.08" y="18.24" type="line"/>
+    </contour>
+    <contour>
+      <point x="429.88" y="232.8" type="line"/>
+      <point x="415.48" y="316.32" type="line"/>
+      <point x="173.56" y="316.32" type="line"/>
+      <point x="187.96" y="232.8" type="line"/>
+    </contour>
+  </outline>
+</glyph>

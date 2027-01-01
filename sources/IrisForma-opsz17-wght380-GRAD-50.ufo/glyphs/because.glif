@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="because" format="2">
+  <advance width="520"/>
+  <unicode hex="2235"/>
+  <outline>
+    <component base="period" xScale="0.8" yScale="0.8" xOffset="17.6" yOffset="352.2"/>
+    <component base="period" xScale="0.8" yScale="0.8" xOffset="297.6" yOffset="352.2"/>
+    <component base="period" xScale="0.8" yScale="0.8" xOffset="157.6" yOffset="112.2"/>
+  </outline>
+</glyph>

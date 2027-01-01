@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="planckhbar" format="2">
+  <advance width="600"/>
+  <unicode hex="210F"/>
+  <outline>
+    <contour>
+      <point x="63" y="0" type="line"/>
+      <point x="194" y="0" type="line"/>
+      <point x="194" y="259" type="line"/>
+      <point x="194" y="339"/>
+      <point x="242" y="404"/>
+      <point x="313" y="404" type="curve"/>
+      <point x="370" y="404"/>
+      <point x="410" y="368"/>
+      <point x="410" y="301" type="curve"/>
+      <point x="410" y="0" type="line"/>
+      <point x="541" y="0" type="line"/>
+      <point x="541" y="317" type="line"/>
+      <point x="541" y="445"/>
+      <point x="475" y="526"/>
+      <point x="349" y="526" type="curve"/>
+      <point x="282" y="526"/>
+      <point x="223" y="493"/>
+      <point x="194" y="446" type="curve"/>
+      <point x="186" y="446" type="line"/>
+      <point x="194" y="535" type="line"/>
+      <point x="194" y="716" type="line"/>
+      <point x="63" y="716" type="line"/>
+    </contour>
+    <contour>
+      <point x="53" y="509.18" type="line"/>
+      <point x="551" y="509.18" type="line"/>
+      <point x="551" y="607.78" type="line"/>
+      <point x="53" y="607.78" type="line"/>
+    </contour>
+  </outline>
+</glyph>

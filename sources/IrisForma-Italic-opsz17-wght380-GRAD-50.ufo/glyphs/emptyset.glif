@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="emptyset" format="2">
+  <advance width="680"/>
+  <unicode hex="2205"/>
+  <outline>
+    <component base="whiteCircle" xScale="0.72" yScale="0.72" xOffset="39.76" yOffset="13.24"/>
+    <component base="slash" xScale="0.86" yScale="0.86" xOffset="186.49" yOffset="-36.88"/>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circledtimes" format="2">
+  <advance width="680"/>
+  <unicode hex="2297"/>
+  <outline>
+    <component base="whiteCircle" xScale="0.72" yScale="0.72" xOffset="39.76" yOffset="13.24"/>
+    <component base="multiply" xScale="0.6" yScale="0.6" xOffset="173.5" yOffset="108.7"/>
+  </outline>
+</glyph>

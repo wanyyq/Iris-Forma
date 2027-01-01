@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="logicalor" format="2">
+  <advance width="620"/>
+  <unicode hex="2228"/>
+  <outline>
+    <contour>
+      <point x="175.36" y="18.24" type="line"/>
+      <point x="255.28" y="18.24" type="line"/>
+      <point x="535.36" y="533.76" type="line"/>
+      <point x="445.36" y="533.76" type="line"/>
+      <point x="246.64" y="160.08" type="line"/>
+      <point x="238.72" y="140.64" type="line"/>
+      <point x="235.84" y="140.64" type="line"/>
+      <point x="232.24" y="160.08" type="line"/>
+      <point x="171.04" y="533.76" type="line"/>
+      <point x="84.64" y="533.76" type="line"/>
+    </contour>
+  </outline>
+</glyph>

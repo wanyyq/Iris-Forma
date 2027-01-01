@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="diagonalellipsis" format="2">
+  <advance width="600"/>
+  <unicode hex="22F1"/>
+  <outline>
+    <component base="period" xScale="0.85" yScale="0.85" xOffset="41.2" yOffset="399.77"/>
+    <component base="period" xScale="0.85" yScale="0.85" xOffset="191.2" yOffset="229.78"/>
+    <component base="period" xScale="0.85" yScale="0.85" xOffset="341.2" yOffset="59.77"/>
+  </outline>
+</glyph>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="equalsuperior" format="2">
+  <advance width="323"/>
+  <unicode hex="207C"/>
+  <outline>
+    <component base="equal" xScale="0.51" yScale="0.51" xOffset="16.97" yOffset="514.09"/>
+  </outline>
+</glyph>

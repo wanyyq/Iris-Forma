@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="union" format="2">
+  <advance width="700"/>
+  <unicode hex="222A"/>
+  <outline>
+    <contour>
+      <point x="301.76" y="12.48" type="curve"/>
+      <point x="430.64" y="12.48"/>
+      <point x="507.68" y="80.88"/>
+      <point x="530.72" y="211.92" type="curve"/>
+      <point x="589.04" y="539.52" type="line"/>
+      <point x="499.76" y="539.52" type="line"/>
+      <point x="441.44" y="209.04" type="line"/>
+      <point x="425.6" y="119.76"/>
+      <point x="372.32" y="92.4"/>
+      <point x="308.96" y="92.4" type="curve"/>
+      <point x="247.04" y="92.4"/>
+      <point x="214.64" y="132.72"/>
+      <point x="228.32" y="209.04" type="curve"/>
+      <point x="286.64" y="539.52" type="line"/>
+      <point x="194.48" y="539.52" type="line"/>
+      <point x="136.88" y="216.96" type="line"/>
+      <point x="110.96" y="74.4"/>
+      <point x="205.28" y="12.48"/>
+    </contour>
+  </outline>
+</glyph>

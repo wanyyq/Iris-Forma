@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="perpendicular" format="2">
+  <advance width="620"/>
+  <unicode hex="22A5"/>
+  <outline>
+    <contour>
+      <point x="283" y="31" type="line"/>
+      <point x="337" y="31" type="line"/>
+      <point x="337" y="561" type="line"/>
+      <point x="283" y="561" type="line"/>
+    </contour>
+    <contour>
+      <point x="88" y="31" type="line"/>
+      <point x="532" y="31" type="line"/>
+      <point x="532" y="85" type="line"/>
+      <point x="88" y="85" type="line"/>
+    </contour>
+  </outline>
+</glyph>

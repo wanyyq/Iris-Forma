@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="reverseEquilibrium" format="2">
+  <advance width="1092"/>
+  <unicode hex="21CB"/>
+  <outline>
+    <contour>
+      <point x="233" y="342" type="line"/>
+      <point x="233" y="503" type="line"/>
+      <point x="1019" y="503" type="line"/>
+      <point x="1019" y="553" type="line"/>
+      <point x="233" y="553" type="line"/>
+      <point x="47" y="528" type="line"/>
+    </contour>
+    <contour>
+      <point x="1046" y="198" type="line"/>
+      <point x="859" y="384" type="line"/>
+      <point x="859" y="223" type="line"/>
+      <point x="74" y="223" type="line"/>
+      <point x="74" y="173" type="line"/>
+      <point x="859" y="173" type="line"/>
+    </contour>
+  </outline>
+</glyph>

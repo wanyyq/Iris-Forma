@@ -1,5 +1,12 @@
 # Iris Forma Changelog
 
+## v1.001 (2026)
+### New
+- Added common mathematical symbols and characters (58 glyphs): relations, set/logic operators, arrows (↔ ↕ ⇐ ⇒ ⇔ ↦ ⇅ ⇌ ⇋), superscript/subscript operators, ∠, ∇, ⊥, ∅, ∈, ∪, ∩, ⊂, ⊃, ∀, ∃, and more.
+- Added chemistry notation support: equilibrium harpoons ⇌ ⇋, superscript/subscript + − = ( ) and superscript n, angle, radical dot ∙, triple bond ≡.
+### Fixed
+- Reduced Windows vertical metrics (WinAscent 1509→1150, WinDescent 1079→292) to fit Latin/Greek/Cyrillic coverage and fix excessive line spacing.
+
 ## v1.000 (2026)
 ### Changed
 - Renamed family and identifiers from Google Sans to Iris Forma (vendor ID `IRFM`).

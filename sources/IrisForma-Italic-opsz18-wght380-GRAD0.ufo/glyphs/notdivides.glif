@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="notdivides" format="2">
+  <advance width="400"/>
+  <unicode hex="2224"/>
+  <outline>
+    <contour>
+      <point x="81" y="-120" type="line"/>
+      <point x="158" y="-120" type="line"/>
+      <point x="319" y="792" type="line"/>
+      <point x="242" y="792" type="line"/>
+    </contour>
+    <contour>
+      <point x="26.98" y="-22.56" type="line"/>
+      <point x="90.94" y="-22.56" type="line"/>
+      <point x="373.02" y="564.56" type="line"/>
+      <point x="309.06" y="564.56" type="line"/>
+    </contour>
+  </outline>
+</glyph>

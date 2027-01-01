@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mapsto" format="2">
+  <advance width="1078"/>
+  <unicode hex="21A6"/>
+  <outline>
+    <component base="rightArrow"/>
+    <component base="bar" yScale="0.47" xOffset="-19.68" yOffset="150.84"/>
+  </outline>
+</glyph>

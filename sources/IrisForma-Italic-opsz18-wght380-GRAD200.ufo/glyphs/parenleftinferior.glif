@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenleftinferior" format="2">
+  <advance width="185"/>
+  <unicode hex="208D"/>
+  <outline>
+    <component base="parenleft" xScale="0.51" yScale="0.51" xOffset="-20.87" yOffset="-100.19"/>
+  </outline>
+</glyph>

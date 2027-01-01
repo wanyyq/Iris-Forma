@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nsuperior" format="2">
+  <advance width="360"/>
+  <unicode hex="207F"/>
+  <outline>
+    <component base="n" xScale="0.53" yScale="0.53" xOffset="20.93" yOffset="504.25"/>
+  </outline>
+</glyph>

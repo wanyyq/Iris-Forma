@@ -52,9 +52,9 @@ Copyright 2026 The Iris Forma Project Authors</string>
 	<key>openTypeOS2VendorID</key>
 	<string>IRFM</string>
 	<key>openTypeOS2WinAscent</key>
-	<integer>1509</integer>
+	<integer>1150</integer>
 	<key>openTypeOS2WinDescent</key>
-	<integer>1079</integer>
+	<integer>292</integer>
 	<key>postscriptBlueValues</key>
 	<array>
 		<integer>-16</integer>
@@ -82,7 +82,7 @@ Copyright 2026 The Iris Forma Project Authors</string>
 	<key>versionMajor</key>
 	<integer>1</integer>
 	<key>versionMinor</key>
-	<integer>0</integer>
+	<integer>1</integer>
 	<key>xHeight</key>
 	<integer>526</integer>
 </dict>

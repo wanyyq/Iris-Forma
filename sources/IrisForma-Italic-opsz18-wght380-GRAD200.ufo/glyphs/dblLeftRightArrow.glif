@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dblLeftRightArrow" format="2">
+  <advance width="1078"/>
+  <unicode hex="21D4"/>
+  <outline>
+    <component base="leftArrow" yScale="0.5" yOffset="191.5"/>
+    <component base="leftArrow" yScale="0.5" yOffset="51.5"/>
+    <component base="rightArrow" yScale="0.5" yOffset="191"/>
+    <component base="rightArrow" yScale="0.5" yOffset="51"/>
+  </outline>
+</glyph>

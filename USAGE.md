@@ -48,6 +48,21 @@ Alternate glyph designs defined in `sources/family.fea`.
 Class kerning, mark (`mark`) and mark-to-mark (`mkmk`) positioning are generated
 from the UFO sources.
 
+
+### Mathematical and chemical symbols
+
+Included in the current release:
+
+- Operators and relations: `≡`, `∓`, `∼`, `≪`, `≫`, `∴`, `∵`, `∘`, `∙`, `∗`, `⊥`, `∠`, `∇`, `⋮`, `⋱`, `‖`, `∣`, `∤`, `∥`, `∖`, `∅`
+- Sets and logic: `∈`, `∉`, `∋`, `∪`, `∩`, `⊂`, `⊃`, `⊆`, `⊇`, `∀`, `∃`, `∄`, `∧`, `∨`, `⊕`, `⊗`
+- Arrows: `← ↑ → ↓ ↔ ↕ ⇐ ⇒ ⇔ ↦ ⇅ ⇄ ⇌ ⇋`
+- Superscripts/subscripts: `⁺ ⁻ ⁼ ⁽ ⁾ ⁿ` and `₊ ₋ ₌ ₍ ₎`
+- Other characters: `ℎ`, `ℏ`, `ℓ`, `℮`, `°`, `′`, `″`, `℃`, `℉`
+
+Chemistry notes: use `⇌`/`⇋` for equilibrium, `→`/`←` for reaction
+direction, `↑`/`↓` for gas/precipitate, `Δ` for heating, `·` for hydrate dots,
+`≡` for triple bonds, and superscript `⁺`/`⁻` for ionic charges.
+
 ## Notes
 
 The Google logo ligatures and PUA glyphs (`G.logo`, `ologo`, …) that existed in

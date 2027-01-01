@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="intersection" format="2">
+  <advance width="700"/>
+  <unicode hex="2229"/>
+  <outline>
+    <contour>
+      <point x="301.76" y="534.52" type="line"/>
+      <point x="208.88" y="534.52"/>
+      <point x="125.36" y="472.6"/>
+      <point x="151.28" y="330.04" type="line"/>
+      <point x="208.88" y="7.48" type="line"/>
+      <point x="254.24" y="7.48" type="curve"/>
+      <point x="195.92" y="337.96" type="curve"/>
+      <point x="180.08" y="427.96"/>
+      <point x="218.96" y="490.6"/>
+      <point x="308.96" y="490.6" type="line"/>
+      <point x="415.52" y="490.6"/>
+      <point x="454.4" y="427.24"/>
+      <point x="470.24" y="337.96" type="line"/>
+      <point x="528.56" y="7.48" type="line"/>
+      <point x="574.64" y="7.48" type="curve"/>
+      <point x="516.32" y="335.08" type="curve"/>
+      <point x="493.28" y="466.12"/>
+      <point x="423.44" y="534.52"/>
+    </contour>
+  </outline>
+</glyph>

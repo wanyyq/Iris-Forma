@@ -2364,6 +2364,64 @@
 		<string>dieresiscomb_acutecomb</string>
 		<string>dieresiscomb_caroncomb</string>
 		<string>dieresiscomb_macroncomb</string>
+		<string>equiv</string>
+		<string>minusplus</string>
+		<string>tildeoperator</string>
+		<string>muchless</string>
+		<string>muchgreater</string>
+		<string>therefore</string>
+		<string>because</string>
+		<string>ringoperator</string>
+		<string>bulletoperator</string>
+		<string>asteriskoperator</string>
+		<string>verticalellipsis</string>
+		<string>diagonalellipsis</string>
+		<string>doublevertical</string>
+		<string>divides</string>
+		<string>notdivides</string>
+		<string>parallelto</string>
+		<string>setminus</string>
+		<string>emptyset</string>
+		<string>element</string>
+		<string>notelement</string>
+		<string>contains</string>
+		<string>union</string>
+		<string>intersection</string>
+		<string>subset</string>
+		<string>superset</string>
+		<string>subsetorequal</string>
+		<string>supersetorequal</string>
+		<string>forall</string>
+		<string>existential</string>
+		<string>nexistential</string>
+		<string>logicalor</string>
+		<string>logicaland</string>
+		<string>perpendicular</string>
+		<string>circledplus</string>
+		<string>circledtimes</string>
+		<string>nabla</string>
+		<string>angle</string>
+		<string>leftRightArrow</string>
+		<string>upDownArrow</string>
+		<string>dblLeftArrow</string>
+		<string>dblRightArrow</string>
+		<string>dblLeftRightArrow</string>
+		<string>mapsto</string>
+		<string>equilibrium</string>
+		<string>reverseEquilibrium</string>
+		<string>plussuperior</string>
+		<string>minussuperior</string>
+		<string>equalsuperior</string>
+		<string>parenleftsuperior</string>
+		<string>parenrightsuperior</string>
+		<string>nsuperior</string>
+		<string>plusinferior</string>
+		<string>minusinferior</string>
+		<string>equalinferior</string>
+		<string>parenleftinferior</string>
+		<string>parenrightinferior</string>
+		<string>planck</string>
+		<string>planckhbar</string>
 	</array>
 	<key>public.openTypeCategories</key>
 	<dict>

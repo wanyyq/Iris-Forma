@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="minussuperior" format="2">
+  <advance width="322"/>
+  <unicode hex="207B"/>
+  <outline>
+    <component base="minus" xScale="0.53" yScale="0.53" xOffset="10.09" yOffset="501.62"/>
+  </outline>
+</glyph>

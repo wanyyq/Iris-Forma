@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parallelto" format="2">
+  <advance width="460"/>
+  <unicode hex="2225"/>
+  <outline>
+    <contour>
+      <point x="19" y="-15.4" type="line"/>
+      <point x="97.4" y="-15.4" type="line"/>
+      <point x="291" y="557.4" type="line"/>
+      <point x="212.6" y="557.4" type="line"/>
+    </contour>
+    <contour>
+      <point x="169" y="-15.4" type="line"/>
+      <point x="247.4" y="-15.4" type="line"/>
+      <point x="441" y="557.4" type="line"/>
+      <point x="362.6" y="557.4" type="line"/>
+    </contour>
+  </outline>
+</glyph>

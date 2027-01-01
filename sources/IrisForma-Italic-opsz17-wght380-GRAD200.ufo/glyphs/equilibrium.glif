@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="equilibrium" format="2">
+  <advance width="1092"/>
+  <unicode hex="21CC"/>
+  <outline>
+    <contour>
+      <point x="829" y="312" type="line"/>
+      <point x="1046" y="528" type="line"/>
+      <point x="829" y="578" type="line"/>
+      <point x="74" y="578" type="line"/>
+      <point x="74" y="478" type="line"/>
+      <point x="829" y="478" type="line"/>
+    </contour>
+    <contour>
+      <point x="260" y="148" type="line"/>
+      <point x="1019" y="148" type="line"/>
+      <point x="1019" y="248" type="line"/>
+      <point x="260" y="248" type="line"/>
+      <point x="260" y="411" type="line"/>
+      <point x="47" y="198" type="line"/>
+    </contour>
+  </outline>
+</glyph>

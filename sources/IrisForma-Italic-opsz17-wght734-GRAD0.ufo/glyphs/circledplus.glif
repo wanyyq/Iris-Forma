@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circledplus" format="2">
+  <advance width="680"/>
+  <unicode hex="2295"/>
+  <outline>
+    <component base="whiteCircle" xScale="0.72" yScale="0.72" xOffset="39.04" yOffset="13.24"/>
+    <component base="plus" xScale="0.62" yScale="0.62" xOffset="155.55" yOffset="102.98"/>
+  </outline>
+</glyph>

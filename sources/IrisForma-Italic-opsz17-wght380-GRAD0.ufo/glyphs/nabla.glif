@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nabla" format="2">
+  <advance width="640"/>
+  <unicode hex="2207"/>
+  <outline>
+    <contour>
+      <point x="93.41" y="550.24" type="line"/>
+      <point x="101.99" y="502.66" type="line"/>
+      <point x="374.99" y="-8.24" type="line"/>
+      <point x="450.65" y="-8.24" type="line"/>
+      <point x="546.59" y="502.66" type="line"/>
+      <point x="538.01" y="550.24" type="line"/>
+    </contour>
+    <contour>
+      <point x="181.55" y="487.06" type="line"/>
+      <point x="474.05" y="487.06" type="line"/>
+      <point x="403.07" y="72.88" type="line"/>
+      <point x="399.95" y="72.88" type="line"/>
+    </contour>
+  </outline>
+</glyph>

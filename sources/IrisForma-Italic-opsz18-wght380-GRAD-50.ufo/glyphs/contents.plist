@@ -1406,6 +1406,8 @@
 	<string>amacron.sc.glif</string>
 	<key>ampersand</key>
 	<string>ampersand.glif</string>
+	<key>angle</key>
+	<string>angle.glif</string>
 	<key>anoteleia</key>
 	<string>anoteleia.glif</string>
 	<key>anoteleia.case</key>
@@ -1448,6 +1450,8 @@
 	<string>asterisk.num.glif</string>
 	<key>asteriskcomb</key>
 	<string>asteriskcomb.glif</string>
+	<key>asteriskoperator</key>
+	<string>asteriskoperator.glif</string>
 	<key>asterism</key>
 	<string>asterism.glif</string>
 	<key>at</key>
@@ -1480,6 +1484,8 @@
 	<string>be-cy.loclS_R_B_.glif</string>
 	<key>be-cy.sc</key>
 	<string>be-cy.sc.glif</string>
+	<key>because</key>
+	<string>because.glif</string>
 	<key>beta</key>
 	<string>beta.glif</string>
 	<key>beta.sc</key>
@@ -1554,6 +1560,8 @@
 	<string>bullet.glif</string>
 	<key>bullet.cap</key>
 	<string>bullet.cap.glif</string>
+	<key>bulletoperator</key>
+	<string>bulletoperator.glif</string>
 	<key>c</key>
 	<string>c.glif</string>
 	<key>c.sc</key>
@@ -1634,6 +1642,10 @@
 	<string>chi.glif</string>
 	<key>chi.sc</key>
 	<string>chi.sc.glif</string>
+	<key>circledplus</key>
+	<string>circledplus.glif</string>
+	<key>circledtimes</key>
+	<string>circledtimes.glif</string>
 	<key>circumflex</key>
 	<string>circumflex.glif</string>
 	<key>circumflexcomb</key>
@@ -1686,6 +1698,8 @@
 	<string>commaturnedabovecomb.glif</string>
 	<key>commaturnedmod</key>
 	<string>commaturnedmod.glif</string>
+	<key>contains</key>
+	<string>contains.glif</string>
 	<key>copyright</key>
 	<string>copyright.glif</string>
 	<key>copyright.alt</key>
@@ -1726,6 +1740,12 @@
 	<string>dasiavaria.case.glif</string>
 	<key>dasiavaria.sc</key>
 	<string>dasiavaria.sc.glif</string>
+	<key>dblLeftArrow</key>
+	<string>dblLeftArrow.glif</string>
+	<key>dblLeftRightArrow</key>
+	<string>dblLeftRightArrow.glif</string>
+	<key>dblRightArrow</key>
+	<string>dblRightArrow.glif</string>
 	<key>dcaron</key>
 	<string>dcaron.glif</string>
 	<key>dcaron.sc</key>
@@ -1774,6 +1794,8 @@
 	<string>dhook.glif</string>
 	<key>dhook.sc</key>
 	<string>dhook.sc.glif</string>
+	<key>diagonalellipsis</key>
+	<string>diagonalellipsis.glif</string>
 	<key>dialytikaoxia</key>
 	<string>dialytikaoxia.glif</string>
 	<key>dialytikaoxia.case</key>
@@ -1828,6 +1850,8 @@
 	<string>divide.glif</string>
 	<key>divide.tf</key>
 	<string>divide.tf.glif</string>
+	<key>divides</key>
+	<string>divides.glif</string>
 	<key>divisionslash</key>
 	<string>divisionslash.glif</string>
 	<key>dje-cy</key>
@@ -1858,6 +1882,8 @@
 	<string>dottedC_ircle.glif</string>
 	<key>doublequestion</key>
 	<string>doublequestion.glif</string>
+	<key>doublevertical</key>
+	<string>doublevertical.glif</string>
 	<key>downArrow</key>
 	<string>downA_rrow.glif</string>
 	<key>downArrow.ss05</key>
@@ -1982,6 +2008,8 @@
 	<string>eldescender-cy.glif</string>
 	<key>eldescender-cy.sc</key>
 	<string>eldescender-cy.sc.glif</string>
+	<key>element</key>
+	<string>element.glif</string>
 	<key>elhook-cy</key>
 	<string>elhook-cy.glif</string>
 	<key>elhook-cy.sc</key>
@@ -2006,6 +2034,8 @@
 	<string>emdash.glif</string>
 	<key>emdash.cap</key>
 	<string>emdash.cap.glif</string>
+	<key>emptyset</key>
+	<string>emptyset.glif</string>
 	<key>emquad</key>
 	<string>emquad.glif</string>
 	<key>emspace</key>
@@ -2122,6 +2152,14 @@
 	<string>equal.glif</string>
 	<key>equal.tf</key>
 	<string>equal.tf.glif</string>
+	<key>equalinferior</key>
+	<string>equalinferior.glif</string>
+	<key>equalsuperior</key>
+	<string>equalsuperior.glif</string>
+	<key>equilibrium</key>
+	<string>equilibrium.glif</string>
+	<key>equiv</key>
+	<string>equiv.glif</string>
 	<key>er-cy</key>
 	<string>er-cy.glif</string>
 	<key>er-cy.sc</key>
@@ -2372,6 +2410,8 @@
 	<string>exclamdown.glif</string>
 	<key>exclamdown.cap</key>
 	<string>exclamdown.cap.glif</string>
+	<key>existential</key>
+	<string>existential.glif</string>
 	<key>f</key>
 	<string>f.glif</string>
 	<key>f-bar_one</key>
@@ -2454,6 +2494,8 @@
 	<string>florin.tf.glif</string>
 	<key>flowerpunctuationmark</key>
 	<string>flowerpunctuationmark.glif</string>
+	<key>forall</key>
+	<string>forall.glif</string>
 	<key>four</key>
 	<string>four.glif</string>
 	<key>four.denominator</key>
@@ -2772,6 +2814,8 @@
 	<string>infinity.glif</string>
 	<key>integral</key>
 	<string>integral.glif</string>
+	<key>intersection</key>
+	<string>intersection.glif</string>
 	<key>io-cy</key>
 	<string>io-cy.glif</string>
 	<key>io-cy.sc</key>
@@ -3032,6 +3076,8 @@
 	<string>leftA_rrow.glif</string>
 	<key>leftArrow.ss05</key>
 	<string>leftA_rrow.ss05.glif</string>
+	<key>leftRightArrow</key>
+	<string>leftRightArrow.glif</string>
 	<key>lefttorightembedding</key>
 	<string>lefttorightembedding.glif</string>
 	<key>lefttorightisolate</key>
@@ -3064,10 +3110,14 @@
 	<string>lje-cy.glif</string>
 	<key>lje-cy.sc</key>
 	<string>lje-cy.sc.glif</string>
+	<key>logicaland</key>
+	<string>logicaland.glif</string>
 	<key>logicalnot</key>
 	<string>logicalnot.glif</string>
 	<key>logicalnot.tf</key>
 	<string>logicalnot.tf.glif</string>
+	<key>logicalor</key>
+	<string>logicalor.glif</string>
 	<key>lowasterisk</key>
 	<string>lowasterisk.glif</string>
 	<key>lowernumeral-greek</key>
@@ -3094,18 +3144,30 @@
 	<string>macroncomb.cap.glif</string>
 	<key>macroncomb.sc</key>
 	<string>macroncomb.sc.glif</string>
+	<key>mapsto</key>
+	<string>mapsto.glif</string>
 	<key>micro</key>
 	<string>micro.glif</string>
 	<key>minus</key>
 	<string>minus.glif</string>
 	<key>minus.tf</key>
 	<string>minus.tf.glif</string>
+	<key>minusinferior</key>
+	<string>minusinferior.glif</string>
+	<key>minusplus</key>
+	<string>minusplus.glif</string>
+	<key>minussuperior</key>
+	<string>minussuperior.glif</string>
 	<key>minute</key>
 	<string>minute.glif</string>
 	<key>mu</key>
 	<string>mu.glif</string>
 	<key>mu.sc</key>
 	<string>mu.sc.glif</string>
+	<key>muchgreater</key>
+	<string>muchgreater.glif</string>
+	<key>muchless</key>
+	<string>muchless.glif</string>
 	<key>multiplicationX</key>
 	<string>multiplicationX_.glif</string>
 	<key>multiply</key>
@@ -3116,6 +3178,8 @@
 	<string>n.glif</string>
 	<key>n.sc</key>
 	<string>n.sc.glif</string>
+	<key>nabla</key>
+	<string>nabla.glif</string>
 	<key>nacute</key>
 	<string>nacute.glif</string>
 	<key>nacute.sc</key>
@@ -3132,6 +3196,8 @@
 	<string>ncommaaccent.sc.glif</string>
 	<key>ndotaccent</key>
 	<string>ndotaccent.glif</string>
+	<key>nexistential</key>
+	<string>nexistential.glif</string>
 	<key>nine</key>
 	<string>nine.glif</string>
 	<key>nine.denominator</key>
@@ -3164,10 +3230,16 @@
 	<string>northW_estA_rrow.glif</string>
 	<key>northWestArrow.ss05</key>
 	<string>northW_estA_rrow.ss05.glif</string>
+	<key>notdivides</key>
+	<string>notdivides.glif</string>
+	<key>notelement</key>
+	<string>notelement.glif</string>
 	<key>notequal</key>
 	<string>notequal.glif</string>
 	<key>notequal.tf</key>
 	<string>notequal.tf.glif</string>
+	<key>nsuperior</key>
+	<string>nsuperior.glif</string>
 	<key>ntilde</key>
 	<string>ntilde.glif</string>
 	<key>ntilde.sc</key>
@@ -3634,14 +3706,24 @@
 	<string>paragraph.glif</string>
 	<key>paragraphseparator</key>
 	<string>paragraphseparator.glif</string>
+	<key>parallelto</key>
+	<string>parallelto.glif</string>
 	<key>parenleft</key>
 	<string>parenleft.glif</string>
 	<key>parenleft.cap</key>
 	<string>parenleft.cap.glif</string>
+	<key>parenleftinferior</key>
+	<string>parenleftinferior.glif</string>
+	<key>parenleftsuperior</key>
+	<string>parenleftsuperior.glif</string>
 	<key>parenright</key>
 	<string>parenright.glif</string>
 	<key>parenright.cap</key>
 	<string>parenright.cap.glif</string>
+	<key>parenrightinferior</key>
+	<string>parenrightinferior.glif</string>
+	<key>parenrightsuperior</key>
+	<string>parenrightsuperior.glif</string>
 	<key>partialdiff</key>
 	<string>partialdiff.glif</string>
 	<key>pe-cy</key>
@@ -3674,6 +3756,8 @@
 	<string>perispomeni.case.glif</string>
 	<key>perispomeni.sc</key>
 	<string>perispomeni.sc.glif</string>
+	<key>perpendicular</key>
+	<string>perpendicular.glif</string>
 	<key>pertenthousand</key>
 	<string>pertenthousand.glif</string>
 	<key>perthousand</key>
@@ -3690,14 +3774,22 @@
 	<string>pi.glif</string>
 	<key>pi.sc</key>
 	<string>pi.sc.glif</string>
+	<key>planck</key>
+	<string>planck.glif</string>
+	<key>planckhbar</key>
+	<string>planckhbar.glif</string>
 	<key>plus</key>
 	<string>plus.glif</string>
 	<key>plus.tf</key>
 	<string>plus.tf.glif</string>
+	<key>plusinferior</key>
+	<string>plusinferior.glif</string>
 	<key>plusminus</key>
 	<string>plusminus.glif</string>
 	<key>plusminus.tf</key>
 	<string>plusminus.tf.glif</string>
+	<key>plussuperior</key>
+	<string>plussuperior.glif</string>
 	<key>popdirectionalformatting</key>
 	<string>popdirectionalformatting.glif</string>
 	<key>popdirectionalisolate</key>
@@ -3808,6 +3900,8 @@
 	<string>registered.glif</string>
 	<key>registered.alt</key>
 	<string>registered.alt.glif</string>
+	<key>reverseEquilibrium</key>
+	<string>reverseEquilibrium.glif</string>
 	<key>reversedze-cy</key>
 	<string>reversedze-cy.glif</string>
 	<key>reversedze-cy.sc</key>
@@ -3850,6 +3944,8 @@
 	<string>ringcomb.cap.glif</string>
 	<key>ringcomb.sc</key>
 	<string>ringcomb.sc.glif</string>
+	<key>ringoperator</key>
+	<string>ringoperator.glif</string>
 	<key>riyalSaudi</key>
 	<string>riyalS_audi.glif</string>
 	<key>riyalSaudi.tf</key>
@@ -3920,6 +4016,8 @@
 	<string>semisoftsign-cy.sc.glif</string>
 	<key>servicemark</key>
 	<string>servicemark.glif</string>
+	<key>setminus</key>
+	<string>setminus.glif</string>
 	<key>seven</key>
 	<string>seven.glif</string>
 	<key>seven.denominator</key>
@@ -4022,8 +4120,16 @@
 	<string>sterling.glif</string>
 	<key>sterling.tf</key>
 	<string>sterling.tf.glif</string>
+	<key>subset</key>
+	<string>subset.glif</string>
+	<key>subsetorequal</key>
+	<string>subsetorequal.glif</string>
 	<key>summation</key>
 	<string>summation.glif</string>
+	<key>superset</key>
+	<string>superset.glif</string>
+	<key>supersetorequal</key>
+	<string>supersetorequal.glif</string>
 	<key>t</key>
 	<string>t.glif</string>
 	<key>t-bar.sc</key>
@@ -4094,6 +4200,8 @@
 	<string>tetse-cy.glif</string>
 	<key>tetse-cy.sc</key>
 	<string>tetse-cy.sc.glif</string>
+	<key>therefore</key>
+	<string>therefore.glif</string>
 	<key>theta</key>
 	<string>theta.glif</string>
 	<key>theta.sc</key>
@@ -4144,6 +4252,8 @@
 	<string>tildecomb.cap.glif</string>
 	<key>tildecomb.sc</key>
 	<string>tildecomb.sc.glif</string>
+	<key>tildeoperator</key>
+	<string>tildeoperator.glif</string>
 	<key>tlig</key>
 	<string>tlig.glif</string>
 	<key>tonos</key>
@@ -4292,6 +4402,8 @@
 	<string>umacron.sc.glif</string>
 	<key>underscore</key>
 	<string>underscore.glif</string>
+	<key>union</key>
+	<string>union.glif</string>
 	<key>uogonek</key>
 	<string>uogonek.glif</string>
 	<key>uogonek.sc</key>
@@ -4302,6 +4414,8 @@
 	<string>upA_rrow.ss05.glif</string>
 	<key>upBlackTriangle</key>
 	<string>upB_lackT_riangle.glif</string>
+	<key>upDownArrow</key>
+	<string>upDownArrow.glif</string>
 	<key>upWhiteTriangle</key>
 	<string>upW_hiteT_riangle.glif</string>
 	<key>upsilon</key>
@@ -4464,6 +4578,8 @@
 	<string>ve-cy.loclB_G_R_.glif</string>
 	<key>ve-cy.sc</key>
 	<string>ve-cy.sc.glif</string>
+	<key>verticalellipsis</key>
+	<string>verticalellipsis.glif</string>
 	<key>w</key>
 	<string>w.glif</string>
 	<key>w.sc</key>
