@@ -1,5 +1,7 @@
 # Iris Forma
 
+[中文](README_zh.md)
+
 Iris Forma is a geometric sans-serif typeface derived from the open-source
 [Google Sans](https://github.com/googlefonts/googlesans) project (upstream
 v14.000). It is developed in a three-axis design space with separate Roman and
