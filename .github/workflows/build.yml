@@ -137,18 +137,16 @@ jobs:
           (cd fonts && zip -r ../dist/IrisForma-android.zip android)
           ls -lh dist
 
-      - name: Create release if missing and upload assets
-        env:
-          GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.ref_name }}
-        run: |
-          if ! gh release view "$TAG" >/dev/null 2>&1; then
-            gh release create "$TAG" --title "Iris Forma $TAG" --generate-notes
-          fi
-          gh release upload "$TAG" \
-            dist/IrisForma-variable.zip \
-            dist/IrisForma-static.zip \
-            dist/IrisForma-figma.zip \
-            dist/IrisForma-android.zip \
-            fonts/variable/*.ttf \
-            --clobber
+      - name: Create Release and upload assets
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_name }}
+          name: Iris Forma ${{ github.ref_name }}
+          generate_release_notes: true
+          fail_on_unmatched_files: true
+          files: |
+            dist/IrisForma-variable.zip
+            dist/IrisForma-static.zip
+            dist/IrisForma-figma.zip
+            dist/IrisForma-android.zip
+            fonts/variable/*.ttf
